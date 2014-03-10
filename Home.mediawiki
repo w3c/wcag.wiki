@@ -1,6 +1,6 @@
 This repository is home to the WCAG 2.0 source documents for the WCAG 2.0 standard and supporting documents.
 
-WCAG 2.0 itself is a stable Web Standard that is not changing. However, the [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/ Techniques for WCAG 2.0] and [http://www.w3.org/TR/2010/NOTE-UNDERSTANDING-WCAG20-20101014/ Understanding WCAG 2.0] are updated approximately every six months.
+[http://www.w3.org/TR/WCAG20 WCAG 2.0] is a stable Web Standard that is not changing. However, the [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/ Techniques for WCAG 2.0] and [http://www.w3.org/TR/2010/NOTE-UNDERSTANDING-WCAG20-20101014/ Understanding WCAG 2.0] are updated approximately every six months.
 
 Your comments on WCAG 2.0 maybe be used for an errata (documenting errors), for updating Understanding WCAG 2.0 and Techniques for WCAG 2.0, or for informing the next generation of accessibility standards and guidelines.
 
