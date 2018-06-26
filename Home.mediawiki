@@ -6,8 +6,6 @@ Your comments on WCAG maybe be used for an errata (documenting errors), for upda
 
 ==Commenting on WCAG documents with GitHub==
 
-The WCAG 2.0 sources page includes basic information about the files contained in the GitHub repository to help commenters understand which files to edit.
-
 '''Pull requests should be made against the [https://github.com/w3c/wcag/branches latest working branch] rather than the master branch'''.  When a pull request is accepted by the Working Group, an editor will integrate changes into the working branch. When it is time to publish the complete document as a refreshed document (about every six months) then the working branch will be merged into the master branch. Pull requests and issues that are accepted by the working group will be merged into the source documents and the commenter will receive a notification from GitHub that the pull request was accepted and an email indicating this will also be sent to the public WCAG comments email list. 
 
 ===Suggestions for comments submitted via GitHub pull requests===
