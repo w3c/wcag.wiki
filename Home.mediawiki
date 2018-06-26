@@ -1,8 +1,8 @@
-This repository is home to the WCAG 2.0 source documents for the WCAG 2.0 standard and supporting documents.
+This repository is home to the WCAG 2.0 and WCAG 2.1 source documents for the WCAG 2.0 and WCAG 2.1 standards and supporting documents.
 
-[http://www.w3.org/TR/WCAG20 WCAG 2.0] is a stable Web Standard that is not changing. However, the [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/ Techniques for WCAG 2.0] and [http://www.w3.org/TR/2010/NOTE-UNDERSTANDING-WCAG20-20101014/ Understanding WCAG 2.0] are updated approximately every six months.
+[http://www.w3.org/TR/WCAG20 WCAG 2.0] and [http://www.w3.org/TR/WCAG21 WCAG 2.1] are stable Web Standards that are not changing. However, the [https://www.w3.org/WAI/WCAG21/Techniques/ Techniques for WCAG] and [https://www.w3.org/WAI/WCAG21/Understanding/ Understanding WCAG] are updated approximately every six months.
 
-Your comments on WCAG 2.0 maybe be used for an errata (documenting errors), for updating Understanding WCAG 2.0 and Techniques for WCAG 2.0, or for informing the next generation of accessibility standards and guidelines.
+Your comments on WCAG maybe be used for an errata (documenting errors), for updating Understanding WCAG and Techniques for WCAG, or for informing the next generation of accessibility standards and guidelines.
 
 ==Commenting on WCAG documents with GitHub==
 
