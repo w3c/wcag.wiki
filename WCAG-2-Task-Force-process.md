@@ -1,0 +1,80 @@
+The informative WCAG 2.x content is worked on by The "WCAG 2.x" Task-Force within the Accessibility Guidelines Working group.
+
+Compared to other task forces, there is a magnitude more issues raised, so we have tried to optimise the process for efficient and transparent working. 
+
+Most of the work gets done on GitHub, if there is an impasse or decisions needed by AGWG it will be escallated to a meeting.
+
+## Weekly
+
+### Facilitators manage incoming issues and the board:
+
+1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage [which we need to define, including potentially moving some issues to discussions], add labels or comments as appropriate.
+2. Monitor stale items on the board and encourage the progression of issues.
+3. Assess the items in Draft.
+4. Prepare agenda for Friday call, which we don’t think needs to be distributed in advance
+
+### Participants review the board:
+
+1. Ensure any issues they have been assigned are kept active (and commented) and, when ready to be reviewed by the group, have their status changed to Drafted and label them as Bug Fix, Editorial, or Substantive.
+2. Shepherd PRs they created to completion, including incorporating feedback from WG review.
+3. Examine the unassigned issues with a project board status of To Do
+  * If they see one they are interested in, self-assign it.
+* When they begin working on it, change its status to In Progress.
+4. Review and comment on other’s items with a Drafted status, including self-assigning themselves as a Reviewer.
+
+## At weekly meetings:
+1. Appoint a scribe (often Co-facilitator for now).
+2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following set agenda.
+
+### Standing Agenda
+1. Review ‘For Discussion’ items
+2. Review ‘Drafted’ items, either:
+  * move back to ‘In Progress’, with more work to do
+  * move to ‘Ready for approval’, if there is general agreement the issue is sufficiently resolved
+leave in ‘Drafted’, if discussion was not concluded satisfactorily
+3. Review ‘To Do’.
+4. Time permitting, items of interest to participants, including open discussions.
+
+## Post TF meeting:
+* Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
+* Biweekly on Mondays, compile and distribute Ready for approval items for AG approval and Done Bug Fixes for AG information (see Approval process for change, below); move to Sent for WG approval and remove Bug Fixes and approved changes from the Done column.
+
+## Approval process for changes:
+
+* Send a summary email every 2 weeks (generally on a monday).
+  * To the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
+  * Any follow-up discussion should be on the TF list only.
+  * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
+* Each change is categorized into one of the four “Levels of issue/change,” below.
+* The ‘bug fixes’ category will be merged already, but it would list the PRs of the changes for transparency. 
+* AG has two weeks to comment on the PR or topic.
+* We will aim to deal with as much as possible asynchronously.
+* The Friday meeting can be time-boxed to discuss initial feedback, and we can make updates to improve the chance of approval.
+* Issues/PRs which have primarily gained thumbs-ups, and no concrete objections remain, will be considered to have consensus.
+* Anything which cannot be resolved (get consensus) in the github thread will be placed on the For discussion column and included in a meeting agenda 
+
+## Project board columns
+
+The project board uses the following columns for managing the status of issues/PRs:
+* **Todo**: Items picked by the facilitators to prioritize items from the backlog.
+* **In progress**: Items being actively worked-on, must already be assigned to someone.
+* **Drafted**: Items ready for TF approval, things to discuss at the next meeting.
+* **Ready for approval**: Items queued for AG approval.
+* **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
+* **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
+* **Done**: Everything merged recently, to be included on the summary email.
+
+Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
+
+## Levels of issue/change:
+
+* **Normative**: Errata, which would be escalated to the chairs and go through a CFC process.
+
+* **Substantive**:  Changes that meaningfully add or alter existing guidance. New techniques, new sections in documents, concepts being added or emphasized.  This includes if there is a total restructuring of an informative document so that it might not be obvious to a casual observer that meaning has not changed. As well, any previously proposed substantive changes which received divergent feedback and have been redrafted.
+
+* **Editorial**: Improvements that are not intended to alter interpretation. Re-phrasing that clearly does not change meaning, but aims to improve readability or understanding of informative documents.  Examples include adding headings, adding or changing sentences, reordering sentences or paragraphs. This includes  previously proposed substantive or editorial changes approved by AG and for which only minor changes were needed to be resolved.
+
+
+* **Bug fix**:  Trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc. will be reported in the PR, but the work will be done as the errors are found.
+
+* **Proposed response**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
