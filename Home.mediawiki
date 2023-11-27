@@ -4,6 +4,10 @@ This repository is home to the WCAG 2.0 and WCAG 2.1 source documents for the WC
 
 Your comments on WCAG maybe be used for an errata (documenting errors), for updating Understanding WCAG and Techniques for WCAG, or for informing the next generation of accessibility standards and guidelines.
 
+The issues are reviewed and dealt with by the WCAG 2.x task force within the Accessibility Guidelines working group. 
+
+The process for the task force is documented.
+
 ==Commenting on WCAG documents with GitHub==
 
 '''Pull requests should be made against the [https://github.com/w3c/wcag/branches latest working branch] rather than the master branch'''.  When a pull request is accepted by the Working Group, an editor will integrate changes into the working branch. When it is time to publish the complete document as a refreshed document (about every six months) then the working branch will be merged into the master branch. Pull requests and issues that are accepted by the working group will be merged into the source documents and the commenter will receive a notification from GitHub that the pull request was accepted and an email indicating this will also be sent to the public WCAG comments email list. 
