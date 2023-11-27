@@ -6,7 +6,7 @@ Your comments on WCAG maybe be used for an errata (documenting errors), for upda
 
 The issues are reviewed and dealt with by the WCAG 2.x task force within the Accessibility Guidelines working group. 
 
-The process for the task force is documented.
+The [https://github.com/w3c/wcag/wiki/WCAG-2-Task-Force-process process for the task force] is documented.
 
 ==Commenting on WCAG documents with GitHub==
 
