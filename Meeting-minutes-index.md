@@ -14,7 +14,8 @@ Meeting minutes will go here.  Although everything is in [GitHub](../issues), we
 
 - [2023-11-17](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0003.html) 
 - [2023-11-10](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0002.html)
-- [2023-12-01](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0001.html
+- [2023-12-01](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0001.html)
+
 
 
 ## Template / Date
