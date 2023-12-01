@@ -69,8 +69,6 @@ Minor wordsmithing, but good to go to AG.
 
 Question about changing title for F46 -- does that change generation?
 
-
-
 https://github.com/w3c/wcag/pull/1642
 
 Accepted changes.
