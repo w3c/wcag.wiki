@@ -16,8 +16,8 @@ Should show version info.
 
 ## 2. Homebrew (Mac OS specific)
 
-1. [Install homebrew](https://formulae.brew.sh/) (which, I’m guessing, most Mac users working on this would likely have anyway)
-2. [Install OpenJDK](https://formulae.brew.sh/formula/openjdk) (openjdk is the free, not going to have to pay for a license fee for it, Java)
+1. [Install homebrew](https://formulae.brew.sh/)
+2. [Install OpenJDK](https://formulae.brew.sh/formula/openjdk)
 3. [Install ant](https://formulae.brew.sh/formula/ant)
 
 ## Building the documents
