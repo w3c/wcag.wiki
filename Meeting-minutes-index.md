@@ -10,7 +10,7 @@ Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, P
 
 Propose process posted to AG, a few Thumbs Up early.  So working as intended.
 
-https://github.com/orgs/w3c/projects/56
+https://github.com/orgs/w3c/projects/56/views/1
 
 Patrick outlined:
 https://github.com/w3c/wcag/pull/910
@@ -25,7 +25,11 @@ Future topic tutorial from Alastair on generating rendering.
 
 Assign self, GitHub icon shows on card.
 
- 
+Discussed:
+https://github.com/w3c/wcag/pull/1517
+
+Agree is correction, so not editorial.  Ready for Drafted column.
+
 
 
 
