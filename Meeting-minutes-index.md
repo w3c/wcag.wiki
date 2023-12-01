@@ -15,8 +15,11 @@ https://github.com/orgs/w3c/projects/56
 Patrick outlined:
 https://github.com/w3c/wcag/pull/910
 
-Giacomo suggests person outline, present to group to try accellearating process.
+Giacomo suggests person outline, present to group to try accelerating process.
 
+Mike proposes folks on call assign themselves to other's issues.
+
+Discussion that full rendering would be helpful.  Patrick used GitHack, which can work pretty well.
 
 
 
