@@ -4,7 +4,7 @@ Meeting minutes will go here.  Although everything is in [GitHub](../issues), we
 
 ### Attendees
 
-Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, Patrick Lauke, Scott O'Hara
+Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, Patrick Lauke, Scott O'Hara, Francis Storr
 
 ### Topics
 
