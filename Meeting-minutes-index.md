@@ -62,9 +62,14 @@ Mike for next week:  TF members own issues, got through list, get items assigned
 
 Alastair:  For bug fixes, Alastair, Mike, Bruce might just merge.
 
+https://github.com/w3c/wcag/pull/3566
+
+Mike highlights changes, notion of "exposed" and other minor editorial.
+Minor wordsmithing, but good to go to AG.
 
 
 
+Meeting minutes, process, and local-builds are in the wiki now: https://github.com/w3c/wcag/wiki
 
 ## 2023
 
