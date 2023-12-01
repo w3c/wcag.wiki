@@ -4,7 +4,7 @@ Meeting minutes will go here.  Although everything is in [GitHub](../issues), we
 
 ### Attendees
 
-Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, Patrick Lauke
+Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, Patrick Lauke, Scott O'Hara
 
 ### Topics
 
@@ -36,7 +36,9 @@ Alastair has concern that extensive enough to need testing.
 
 Alastair volunteers to look for documentation on building locally.  Dan is up for that, but not the rest of us.
 
+https://github.com/w3c/wcag/pull/1823
 
+Clarified status of that reviewed.  Scott does not need re-review, just needs assignment to show on Project Board.
 
 
 ## 2023
