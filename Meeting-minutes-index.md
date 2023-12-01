@@ -69,7 +69,15 @@ Minor wordsmithing, but good to go to AG.
 
 Question about changing title for F46 -- does that change generation?
 
-1642
+
+
+https://github.com/w3c/wcag/pull/1642
+
+Accepted changes.
+
+Capitalization and style guide needed.
+
+Alastair:  Searching for “due to using th elements”, I can’t see anywhere it’s used that isn’t automatically generated.  So reference filename (e.g. F46) is fine.  Title is not determinative.
 
 Meeting minutes, process, and local-builds are in the wiki now: https://github.com/w3c/wcag/wiki
 
