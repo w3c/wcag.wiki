@@ -56,6 +56,10 @@ https://github.com/w3c/wcag/pull/2970
 
 Just a bug fix, how quick can we knock these off?
 
+Patrick:  With this one, have requested review, but that is not happened yet.
+
+Mike for next week:  TF members own issues, got through list, get items assigned and progressed on Board.
+
 
 ## 2023
 
