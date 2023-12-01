@@ -1,4 +1,8 @@
-You can build the understanding and technique documents locally. There are two methods of installing the appropriate software:
+You can build the understanding and technique documents locally. 
+
+The main spec is done separately (with Respec), this is only for the informative docs.
+
+There are two methods of installing the appropriate software:
 
 ## 1. Raw install
 
