@@ -40,6 +40,13 @@ https://github.com/w3c/wcag/pull/1823
 
 Clarified status of that reviewed.  Scott does not need re-review, just needs assignment to show on Project Board.
 
+Mike asks we deal with Board as-is with Draft, that All Checks have passed not determinative.
+
+Scott clarified that assign/versus reviewers not clear.  People who self-assign and draft PR need to be careful about getting feedback.
+
+Mike: 24 items in Draft, I would like co-curation of these items, then take up newer process going forward.
+
+Scott seems like a lot of process.
 
 ## 2023
 
