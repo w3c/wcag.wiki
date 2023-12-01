@@ -30,8 +30,11 @@ https://github.com/w3c/wcag/pull/1517
 
 Agree is correction, so not editorial.  Ready for Drafted column.
 
+https://github.com/w3c/wcag/pull/3572
+Extensive XLST/XLT
+Alastair has concern that extensive enough to need testing.
 
-
+Alastair volunteers to look for documentation on building locally.  Dan is up for that, but not the rest of us.
 
 
 
