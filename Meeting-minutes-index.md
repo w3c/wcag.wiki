@@ -46,7 +46,11 @@ Scott clarified that assign/versus reviewers not clear.  People who self-assign 
 
 Mike: 24 items in Draft, I would like co-curation of these items, then take up newer process going forward.
 
-Scott seems like a lot of process.
+Scott seems like a lot of process, Lori looking for clarification.
+
+For next week, Mike will go through drafted and send note to list.
+
+Patrick and Lori ask for quick pass through drafted items.
 
 ## 2023
 
