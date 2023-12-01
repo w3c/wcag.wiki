@@ -67,7 +67,9 @@ https://github.com/w3c/wcag/pull/3566
 Mike highlights changes, notion of "exposed" and other minor editorial.
 Minor wordsmithing, but good to go to AG.
 
+Question about changing title for F46 -- does that change generation?
 
+1642
 
 Meeting minutes, process, and local-builds are in the wiki now: https://github.com/w3c/wcag/wiki
 
