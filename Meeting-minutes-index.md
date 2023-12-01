@@ -1,1 +1,27 @@
-Meeting minutes will go here.
+Meeting minutes will go here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.
+
+## 2023-12-01
+
+### Attendees
+
+
+
+### Topics
+
+
+
+
+
+## 2023
+
+- [2023-11-17](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0003.html) 
+- [2023-11-10](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0002.html)
+
+
+## Template
+
+### Attendees
+
+
+
+### Topics
