@@ -4,9 +4,13 @@ Meeting minutes will go here.  Although everything is in [GitHub](../issues), we
 
 ### Attendees
 
-
+Dan Bjorge, Bruce Bailey, Alastair Campell, Mike Gower, Giacomo, Lori Oakley, Patrick Lauke
 
 ### Topics
+
+Propose process posted to AG, a few Thumbs Up early.  So working as intended.
+
+
 
 
 
