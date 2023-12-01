@@ -60,6 +60,11 @@ Patrick:  With this one, have requested review, but that is not happened yet.
 
 Mike for next week:  TF members own issues, got through list, get items assigned and progressed on Board.
 
+Alastair:  For bug fixes, Alastair, Mike, Bruce might just merge.
+
+
+
+
 
 ## 2023
 
