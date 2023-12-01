@@ -21,6 +21,12 @@ Mike proposes folks on call assign themselves to other's issues.
 
 Discussion that full rendering would be helpful.  Patrick used GitHack, which can work pretty well.
 
+Future topic tutorial from Alastair on generating rendering.
+
+Assign self, GitHub icon shows on card.
+
+ 
+
 
 
 
