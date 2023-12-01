@@ -10,7 +10,13 @@ Dan Bjorge, Bruce Bailey, Alastair Campbell, Mike Gower, Giacomo, Lori Oakley, P
 
 Propose process posted to AG, a few Thumbs Up early.  So working as intended.
 
-https://github.com/orgs/w3c/projects/56/views/1
+https://github.com/orgs/w3c/projects/56
+
+Patrick outlined:
+https://github.com/w3c/wcag/pull/910
+
+Giacomo suggests person outline, present to group to try accellearating process.
+
 
 
 
