@@ -48,9 +48,14 @@ Mike: 24 items in Draft, I would like co-curation of these items, then take up n
 
 Scott seems like a lot of process, Lori looking for clarification.
 
-For next week, Mike will go through drafted and send note to list.
+For next week, Mike will go through drafted and send note to list.  Look for assignments.
 
 Patrick and Lori ask for quick pass through drafted items.
+
+https://github.com/w3c/wcag/pull/2970
+
+Just a bug fix, how quick can we knock these off?
+
 
 ## 2023
 
