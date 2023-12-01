@@ -81,6 +81,10 @@ Alastair:  Searching for “due to using th elements”, I can’t see anywhere 
 
 Meeting minutes, process, and local-builds are in the wiki now: https://github.com/w3c/wcag/wiki
 
+Mike clarifies that we do want everything to go through backlog.  Co-facilitators will triage before call so bug fixes can be very fast.
+
+
+
 ## 2023
 
 - [2023-11-17](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0003.html) 
