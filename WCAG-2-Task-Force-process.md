@@ -10,34 +10,35 @@ Most of the work gets done on GitHub, if there is an impasse or decisions needed
 
 1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage [which we need to define, including potentially moving some issues to discussions], add labels or comments as appropriate.
 2. Monitor stale items on the board and encourage the progression of issues.
-3. Assess the items in Draft.
-4. Prepare agenda for Friday call, which we don’t think needs to be distributed in advance
+3. Assess the items in **Draft**.
+4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 
 ### Participants review the board:
 
-1. Ensure any issues they have been assigned are kept active (and commented) and, when ready to be reviewed by the group, have their status changed to Drafted and label them as Bug Fix, Editorial, or Substantive.
-2. Shepherd PRs they created to completion, including incorporating feedback from WG review.
-3. Examine the unassigned issues with a project board status of To Do
-  * If they see one they are interested in, self-assign it.
-* When they begin working on it, change its status to In Progress.
-4. Review and comment on other’s items with a Drafted status, including self-assigning themselves as a Reviewer.
+1. Examine the **To Do** issues on the project board.
+   1. If they see one they are interested in, self-assign it.
+   2. When they begin working on it, change its status to **In Progress**.
+1. Shepherd PRs they created to completion, including incorporating feedback from WG review.
+    1. when ready to be reviewed by the group, change status changed to **Drafted**
+    1. label them as _Bug Fix_, _Editorial_, or _Substantive_
+1. Review and comment on other’s items with a **Drafted** status, including self-assigning as a Reviewer.
 
 ## At weekly meetings:
 1. Appoint a scribe (often Co-facilitator for now).
-2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following set agenda.
+2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
 
 ### Standing Agenda
-1. Review ‘For Discussion’ items
-2. Review ‘Drafted’ items, either:
-  * move back to ‘In Progress’, with more work to do
-  * move to ‘Ready for approval’, if there is general agreement the issue is sufficiently resolved
-leave in ‘Drafted’, if discussion was not concluded satisfactorily
-3. Review ‘To Do’.
+1. Review ‘For discussion’ items
+2. Review ‘Drafted’ items (30 min), either:
+   1. move back to **In progress**, with more work to do
+   1. move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved
+leave in **Drafted**, if discussion was not concluded satisfactorily
+3. Review ‘To do’.
 4. Time permitting, items of interest to participants, including open discussions.
 
 ## Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
-* Biweekly on Mondays, compile and distribute Ready for approval items for AG approval and Done Bug Fixes for AG information (see Approval process for change, below); move to Sent for WG approval and remove Bug Fixes and approved changes from the Done column.
+* Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
 ## Approval process for changes:
 
@@ -51,18 +52,19 @@ leave in ‘Drafted’, if discussion was not concluded satisfactorily
 * We will aim to deal with as much as possible asynchronously.
 * The Friday meeting can be time-boxed to discuss initial feedback, and we can make updates to improve the chance of approval.
 * Issues/PRs which have primarily gained thumbs-ups, and no concrete objections remain, will be considered to have consensus.
-* Anything which cannot be resolved (get consensus) in the github thread will be placed on the For discussion column and included in a meeting agenda 
+* Anything which cannot be resolved (get consensus) in the github thread will be placed on the **For discussion** column and included in a meeting agenda 
 
 ## Project board columns
 
 The project board uses the following columns for managing the status of issues/PRs:
-* **Todo**: Items picked by the facilitators to prioritize items from the backlog.
+* **To do**: Items picked by the facilitators to prioritize items from the backlog.
 * **In progress**: Items being actively worked-on, must already be assigned to someone.
-* **Drafted**: Items ready for TF approval, things to discuss at the next meeting.
+* **Drafted**: Items ready for TF review, things to discuss at the next meeting.
 * **Ready for approval**: Items queued for AG approval.
 * **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
 * **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
-* **Done**: Everything merged recently, to be included on the summary email.
+* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
+* **Done**: Everything merged or completed.
 
 Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
