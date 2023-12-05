@@ -4,6 +4,20 @@ Compared to other task forces, there is a magnitude more issues raised, so we ha
 
 Most of the work gets done on GitHub, if there is an impasse or decisions needed by AGWG it will be escallated to a meeting.
 
+## Overview
+
+The following diagram is an overview of the process, which is explained in detail below.
+
+<img href="https://github.com/w3c/wcag/assets/216630/8033a6c0-c52e-4f90-9831-1d92d4cecb38" alt="Diagram of the process, explained below">
+
+As a very brief overview:
+- Issues or Pull Requests (PRs) are raised.
+- Someone takes on issue/PR as an assignment.
+- When drafted, the Task Force reviews it.
+- When agreed, the Accessibility Guidelines Working Group review it.
+- If either stage is not approved, it goes back to drafting.
+- If approved by both, it is merged / closed.
+
 ## Weekly
 
 ### Facilitators manage incoming issues and the board:
