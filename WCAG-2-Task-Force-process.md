@@ -7,7 +7,7 @@ Most of the work gets done on GitHub, if there is an impasse or decisions needed
 ## Overview
 
 The following diagram is an overview of the process, which is explained in detail below.
-![WCAG2-TF-process](https://github.com/w3c/wcag/assets/216630/4e36093d-82d0-4b18-bb70-400cac6d908e)
+![Process overview diagram, explained below.](https://github.com/w3c/wcag/assets/216630/4e36093d-82d0-4b18-bb70-400cac6d908e)
 
 As a very brief overview:
 - Issues or Pull Requests (PRs) are raised.
