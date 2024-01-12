@@ -44,7 +44,7 @@ As a very brief overview:
 2. Review ‘Drafted’ items (30 min), either:
    1. move back to **In progress**, with more work to do
    1. move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved
-leave in **Drafted**, if discussion was not concluded satisfactorily
+   1. leave in **Drafted**, if discussion was not concluded satisfactorily
 3. Review ‘To do’.
 4. Time permitting, items of interest to participants, including open discussions.
 
