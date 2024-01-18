@@ -48,6 +48,8 @@ As a very brief overview:
 3. Review ‘To do’.
 4. Time permitting, items of interest to participants, including open discussions.
 
+[Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
+
 ## Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
