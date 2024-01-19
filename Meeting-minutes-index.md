@@ -1,32 +1,28 @@
-Meeting minutes will go here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.
+Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.
 
-## Template
+## 2024
 
-### Date
-
-### Attendees
-
-### Issues / PRs / Discussions
-
-### Other Topics
-
+- [2024-01-19](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0005.html)
+- [2024-01-12](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0002.html)
 
 ## 2023
 
-- [2023-11-17](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0003.html) 
+- [2023-11-17](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0003.html)
 - [2023-11-10](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Nov/0002.html)
 - [2023-12-01](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0001.html)
 - [2023-12-08](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0007.html)
 
-
-## Template / Date
+## Notes Template
 
 ### Attendees
 
-### Issues / PRs / Discussions
+### Standing Agenda
 
-- 
-- 
-- 
+1. Review ‘For discussion’ items
+1. Review ‘Drafted’ items (30 min), either:
+- move back to In progress, with more work to do
+- move to Ready for approval, if there is general agreement the issue is sufficiently resolved
+- leave in Drafted, if discussion was not concluded satisfactorily
+1. Review ‘To do’.
+1. Time permitting, items of interest to participants, including open discussions.
 
-### Other Topics
