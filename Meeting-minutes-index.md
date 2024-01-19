@@ -20,9 +20,9 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 1. Review ‘For discussion’ items
 1. Review ‘Drafted’ items (30 min), either:
-- move back to In progress, with more work to do
-- move to Ready for approval, if there is general agreement the issue is sufficiently resolved
-- leave in Drafted, if discussion was not concluded satisfactorily
+  - move back to In progress, with more work to do
+  - move to Ready for approval, if there is general agreement the issue is sufficiently resolved
+  - leave in Drafted, if discussion was not concluded satisfactorily
 1. Review ‘To do’.
 1. Time permitting, items of interest to participants, including open discussions.
 
