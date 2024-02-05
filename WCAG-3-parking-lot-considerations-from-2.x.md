@@ -11,9 +11,10 @@ For WCAG 3, a requirement to document accessible methods/keyboard where they dev
 
 [2.2.1](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html) also introduces the idea of ‘before encountered’. IMO WCAG 3 should introduce a notion of documentation within the current UI or some such wording to establish that the user does not need to spend effort figuring out how to operate.
 
-## Poor terminology
-
-WCAG 2.x could use an editorial pass to remove “trigger” words.  One example is “requires”, as a reader might easily infer it to mean “required” (or requirement for conformance. Example from 3.3.2:
+## Poor terminology to revise/avoid
+WCAG 2.x could use an editorial pass to remove “trigger” words. 
+### "Requires"
+ One example is “requires”, as a reader might easily infer it to mean “required” (or requirement for conformance. Example from 3.3.2:
 Labels or instructions are provided when content requires user input.
 This use of “requires” is a conditional for when 3.3.2 is applicable, but has been read and understood as a broad requirement that labels and instructions must always be provided for conformance.
 
