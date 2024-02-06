@@ -15,6 +15,6 @@ For WCAG 3, a requirement to document accessible methods/keyboard where they dev
 WCAG 2.x could use an editorial pass to remove “trigger” words. 
 ## "Requires"
  One example is “requires”, as a reader might easily infer it to mean “required” (or requirement for conformance). Example from 3.3.2:
-Labels or instructions are provided when content requires user input.
-This use of “requires” is a conditional for when 3.3.2 is applicable, but has been read and understood as a broad requirement that labels and instructions must always be provided for conformance.
+"Labels or instructions are provided when content requires user input."
+This use of “requires” is not intended to be read to mean that labels are only provided for fields that are marked as "required". The intent is that labels or instructions must be in place for each input field.
 
