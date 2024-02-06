@@ -18,5 +18,5 @@ WCAG 2.x could use an editorial pass to remove “trigger” words.
 
 "Labels or instructions are provided when content requires user input."
 
-This use of “requires” is not intended to be read to mean that labels are only provided for fields that are marked as "required". The intent is that labels or instructions should exist for each input field.
+This use of “requires” is not intended to be read to mean that labels are only provided for fields that are marked as "required". The intent is that labels or instructions should exist for input fields.
 
