@@ -3,9 +3,10 @@ You can build the understanding and technique documents locally.
 
 The main spec is done separately (with Respec), this is only for the informative docs.
 
+### Installing
 There are two methods of installing the appropriate software:
 
-### 1. Raw install
+#### 1. Raw install
 
 Firsly install Java.
  
@@ -15,7 +16,7 @@ E.g. typing at the command-line:
 `# ant -version`
 Should show version info.
 
-### 2. Homebrew (Mac OS specific)
+#### 2. Homebrew (Mac OS specific)
 
 1. [Install homebrew](https://formulae.brew.sh/)
 2. [Install OpenJDK](https://formulae.brew.sh/formula/openjdk)
