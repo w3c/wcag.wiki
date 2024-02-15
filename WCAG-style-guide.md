@@ -3,7 +3,7 @@ Any updates to WCAG guidance should follow the [W3C Manual of Style](https://www
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific style and word usage guides are being begun here. These should be considered draft; they have not been vetted or adopted. However, they follow the most established conventions currently used in documents.
 
 ## Style
-## Figures and illustrations
+### Figures and illustrations
 In figure captions, spell out the word _figure_, numbering illustrations sequentially within the document. Separate the figure number from the captions only by a space, then capitalize of the first word of the caption. Captions are generally written as sentences with terminating punctuation. Do not use a period if the caption is only a sentence fragment.
 
 #### Example
