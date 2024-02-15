@@ -1,10 +1,11 @@
+## Document build
 You can build the understanding and technique documents locally. 
 
 The main spec is done separately (with Respec), this is only for the informative docs.
 
 There are two methods of installing the appropriate software:
 
-## 1. Raw install
+### 1. Raw install
 
 Firsly install Java.
  
@@ -14,13 +15,13 @@ E.g. typing at the command-line:
 `# ant -version`
 Should show version info.
 
-## 2. Homebrew (Mac OS specific)
+### 2. Homebrew (Mac OS specific)
 
 1. [Install homebrew](https://formulae.brew.sh/)
 2. [Install OpenJDK](https://formulae.brew.sh/formula/openjdk)
 3. [Install ant](https://formulae.brew.sh/formula/ant)
 
-## Building the documents
+### Building the documents
 
 From the base WCAG directory (the one containing build.xml) type "ant -projecthelp" to get a list of commands you can run. E.g., `ant understanding` generates the Understanding, and `ant techniques` generates the Techniques. It will generate them into the "output" directory, plus some intermediate files a few other places.
  
