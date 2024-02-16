@@ -1,6 +1,6 @@
 Any updates to WCAG guidance should follow the [WAI Style Guide](https://www.w3.org/WAI/EO/wiki/Style) and [W3C Manual of Style](https://www.w3.org/Guide/manual-of-style/), which specifies [Merriam-Webster's online dictionary](https://www.merriam-webster.com/) as the primary source for spelling, and the Chicago Manual of Style as the arbiter of style (online subscription necessary, but pick up a used copy in used bookstores anywhere).
 
-For commonly used constructs, the following style and word usage guides have been started. These should be considered draft; they have not been vetted or adopted. However, they follow the most established conventions currently used in documents.
+For commonly used constructs not covered in the WAI guide, the following style and word usage guides have been started. These should be considered draft; they have not been vetted or adopted. However, they follow the most established conventions currently used in documents.
 
 ## Style
 ### Figures and illustrations
