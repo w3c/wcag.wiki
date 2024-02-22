@@ -1,8 +1,8 @@
-The informative WCAG 2.x content is worked on by The "WCAG 2.x" Task-Force within the Accessibility Guidelines Working group.
+Informative WCAG 2.x content is worked on by The "WCAG 2" Task Force within the Accessibility Guidelines Working group.
 
-Compared to other task forces, there is a magnitude more issues raised, so we have tried to optimise the process for efficient and transparent working. 
+Compared to other task forces, there are more issues raised, so we have tried to optimise the process for efficient and transparent working. 
 
-Most of the work gets done on GitHub, if there is an impasse or decisions needed by AGWG it will be escallated to a meeting.
+Most of the work gets done on GitHub; if there is an impasse, or decisions needed by AGWG, it will be escalated to a WG meeting.
 
 ## Overview
 
