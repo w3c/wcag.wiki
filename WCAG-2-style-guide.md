@@ -3,19 +3,30 @@ Any updates to WCAG guidance should follow the [WAI Style Guide](https://www.w3.
 For commonly used constructs not covered in the WAI guide, the following style and word usage guides have been started. These should be considered draft; they have not been vetted or adopted. However, they follow the most established conventions currently used in documents.
 
 ## Style
+
 ### Figures and illustrations
+
 In figure captions and references, spell out the word _figure_, numbering illustrations sequentially within the document. Separate the figure number from the captions only by a space, then capitalize of the first word of the caption. Captions are generally written as sentences with terminating punctuation. Do not use a period if the caption is only a sentence fragment.
 
 #### Example
+
 Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA).
 
 
 ## Word usage
+
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific word usage is being begun here.
 
 ### S
+
 <dl>
 <dt>Success Criterion, Success Criteria</dt>
 <dd>Always capitalize</dd>
 </dl>
 
+Success Criterion, Success Criteria
+: always capitalize (this is contrary to WAI style
+
+web
+: lowercase _except_ if proper noun meaning World Wide Web
+: use webpage, website (not web page, website)
