@@ -1,4 +1,4 @@
-Informative WCAG 2.x content is worked on by The "WCAG 2" Task Force within the Accessibility Guidelines Working group.
+Predominantly informative WCAG 2.x content is worked on by The "WCAG 2" Task Force within the Accessibility Guidelines Working group.
 
 Compared to other task forces, there are more issues raised, so we have tried to optimise the process for efficient and transparent working. 
 
