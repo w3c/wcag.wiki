@@ -13,21 +13,21 @@ In figure captions and references, spell out the word _figure_, numbering illust
 Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA).
 
 
-## Word usage
+### Word usage
 
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific word usage is being begun here.
 
-### S
+#### S
 
 <dl>
 <dt>Success Criterion, Success Criteria</dt>
-<dd>always capitalize (this is contrary to WAI style, but is the long-standing practice)</dd>
+<dd>always capitalize (this is contrary to WAI style, but is the long-standing practice for AG WG documents)</dd>
 </dl>
 
-### W
+#### W
 
 <dl>
 <dt>web</dt>
-<dd>lowercase _except_ if proper noun meaning World Wide Web</dd>
+<dd>lowercase <em>except</em> if proper noun meaning World Wide Web</dd>
 <dd>use webpage, website (not web page, website)</dd>
 </dl>
