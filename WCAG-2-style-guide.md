@@ -21,12 +21,13 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 
 <dl>
 <dt>Success Criterion, Success Criteria</dt>
-<dd>Always capitalize</dd>
+<dd>always capitalize (this is contrary to WAI style, but is the long-standing practice)</dd>
 </dl>
 
-Success Criterion, Success Criteria
-: always capitalize (this is contrary to WAI style
+### W
 
-web
-: lowercase _except_ if proper noun meaning World Wide Web
-: use webpage, website (not web page, website)
+<dl>
+<dt>web</dt>
+<dd>lowercase _except_ if proper noun meaning World Wide Web</dd>
+<dd>use webpage, website (not web page, website)</dd>
+</dl>
