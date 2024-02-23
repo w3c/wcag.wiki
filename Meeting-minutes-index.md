@@ -15,11 +15,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 - [2023-12-01](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0001.html)
 - [2023-12-08](https://lists.w3.org/Archives/Public/public-wcag2-issues/2023Dec/0007.html)
 
-## Notes Template
-
-### Attendees
-
-### Standing Agenda
+## Standing Agenda
 
 1. Review ‘For discussion’ items
 1. Review ‘Drafted’ items (30 min), either:
