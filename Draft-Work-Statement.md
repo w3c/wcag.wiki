@@ -32,12 +32,11 @@ The WCAG 2 TF has developed a [workflow process](https://github.com/w3c/wcag/wik
 ## Communication
 The communications of the WCAG 2 Task Force are publicly visible. Communication mechanisms include:
 
-* Up-to-date task force homepage;
-* Publicly archived mailing list;
-* Public GitHub and Wiki spaces;
-* Public group surveys and minutes;
-* Regular updates to the AGWG;
-* Scheduled deliverable reviews.
+* Task force homepage (link TBC);
+* [Publicly archived mailing list](https://lists.w3.org/Archives/Public/public-wcag2-issues/);
+* Public [GitHub](https://github.com/w3c/wcag/) and [Wiki](https://github.com/w3c/wcag/wiki) spaces;
+* Public minutes (on the wiki and email list);
+* Regular updates to the AGWG via the [AGWG email list](https://lists.w3.org/Archives/Public/w3c-wai-gl/);
 
 ## Participation
 To join this WCAG 2 Task Force, individuals must be participants of AG WG. Participants are expected to actively contribute to the work of the task force, including:
