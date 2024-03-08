@@ -67,7 +67,7 @@ As a very brief overview:
 * The Friday meeting can be time-boxed to discuss initial feedback, and we can make updates to improve the chance of approval.
 * Issues/PRs which have had at least 5 people review, primarily gained thumbs-ups, and for which no concrete objections remain, will be considered to have consensus.
 * Anything which cannot be resolved (get consensus) in the github thread will be placed on the **For discussion** column and included in a meeting agenda 
-* Anything normative (errata) will be brought to an AG meeting.
+* Any proposed normative change will be tagged as both Normative and Erratum Raised will be brought to an AG meeting.
 
 ## Project board columns
 
@@ -85,11 +85,11 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 ## Levels of issue/change:
 
-* **Normative**: Errata, which would be escalated to the chairs and go through a CFC process.
+* **Normative**: Changes to the normative text of the specification, which would individually be escalated to the chairs as a Normative Erratum Raised and go through a CFC process.
 
 * **Substantive**:  Changes that meaningfully add or alter existing guidance. New techniques, new sections in documents, concepts being added or emphasized.  This includes if there is a total restructuring of an informative document so that it might not be obvious to a casual observer that meaning has not changed. As well, any previously proposed substantive changes which received divergent feedback and have been redrafted.
 
-* **Editorial**: Improvements that are not intended to alter interpretation. Re-phrasing that clearly does not change meaning, but aims to improve readability or understanding of informative documents.  Examples include adding headings, adding or changing sentences, reordering sentences or paragraphs. This includes  previously proposed substantive or editorial changes approved by AG and for which only minor changes were needed to be resolved.
+* **Editorial**: Improvements that are not intended to alter interpretation. Re-phrasing that clearly does not change meaning, but aims to improve readability or understanding of informative documents.  Examples include adding headings, adding or changing sentences, reordering sentences or paragraphs. This includes  previously proposed substantive or editorial changes approved by AG and for which only minor changes were needed to be resolved. Note that changes to examples or notes within the technical standard are tagged with Erratum Raised, but do not constitute normative changes, so do not also get the Normative tag (instead, Editorial). Examples and notes in definitions, for example, are not normative, but do need to go through a specific adoption and merge process.
 
 
 * **Bug fix**:  Trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc. will be reported in the PR, but the work will be done as the errors are found.
