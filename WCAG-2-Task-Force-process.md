@@ -22,7 +22,7 @@ As a very brief overview:
 
 1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage [which we need to define, including potentially moving some issues to discussions], add labels or comments as appropriate.
 2. Monitor stale items on the board and encourage the progression of issues.
-3. Assess the items in **Draft**.
+3. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., "Closes #issueNumber") the PR should be add to the Project, and the Issue should be removed. If the PR does not close the issue, both the PR and Issue remain on the Project board.
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 
 ### Participants review the board:
