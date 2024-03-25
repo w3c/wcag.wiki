@@ -2,15 +2,16 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2024
 
-- [2024-01-12](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0002.html)
-- [2024-01-19](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0005.html)
-- [2024-01-26](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0008.html)
-- [2024-02-09](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0006.html)
-- [2024-02-16](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0012.html)
-- [2024-02-23](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0014.html)
+- [2024-03-22](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0010.html)
+- [2024-03-15](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0004.html)
+- [2024-03-08](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0003.html)
 - [2024-03-01](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0000.html)
-- 2024-03-08
-- 2024-03-15
+- [2024-02-23](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0014.html)
+- [2024-02-16](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0012.html)
+- [2024-02-09](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Feb/0006.html)
+- [2024-01-26](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0008.html)
+- [2024-01-19](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0005.html)
+- [2024-01-12](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jan/0002.html)
 
 ## 2023
 
