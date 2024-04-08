@@ -24,6 +24,7 @@ As a very brief overview:
 2. Monitor stale items on the board and encourage the progression of issues.
 3. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., "Closes #issueNumber") the PR should be add to the Project, and the Issue should be removed. If the PR does not close the issue, both the PR and Issue remain on the Project board.
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
+5. Handle the merging of WG-approved PRs, and the recording of errata.
 
 ### Participants review the board:
 
