@@ -85,7 +85,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 ## Levels of issue/change:
 
-* **Normative**: Changes to the normative text of the specification, which would individually be escalated to the chairs as a Normative Erratum Raised and go through a CFC process.
+* **Normative**: Changes to the normative text of the specification, as defined in [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements), which would individually be escalated to the chairs as a Normative Erratum Raised and go through a CFC process.
 
 * **Substantive**:  Changes that meaningfully add or alter existing guidance. New techniques, new sections in documents, concepts being added or emphasized.  This includes if there is a total restructuring of an informative document so that it might not be obvious to a casual observer that meaning has not changed. As well, any previously proposed substantive changes which received divergent feedback and have been redrafted.
 
