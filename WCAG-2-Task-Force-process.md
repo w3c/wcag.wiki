@@ -97,8 +97,10 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
 
 ### Errata changes
-All changes to the [specification](https://www.w3.org/TR/WCAG22) should appear in the [Errata](https://www.w3.org/WAI/WCAG22/errata/). Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) do not.
+All changes to the [specification](https://www.w3.org/TR/WCAG22) appear in the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) do not.
+
+IMPORTANT: The Task Force will not propose any substantive errata, as defined by the [W3C Process Document](https://www.w3.org/2023/Process-20231103/).
 
 Non-normative changes to the specification, such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes will appear in the [Editorial Errata section](https://www.w3.org/WAI/WCAG22/errata/#editorial), as will normative changes that are listed in the first two subsectinos of[6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes).
 
-Substantive normative changes](https://www.w3.org/WAI/WCAG22/errata/#substantive), as defined, are not within the scope of the Task Force. It is important to point out that the labels "Substantive" and "Editorial" used within the Task Force process do not correlate to these definitions. All errata proposed by the Task Force fall under the definition of "Editorial Errata" as described in the [W3C Process Document](https://www.w3.org/2023/Process-20231103/).
+[Substantive normative changes](https://www.w3.org/WAI/WCAG22/errata/#substantive), as defined, are not within the scope of the Task Force. It is important to point out that the labels "Substantive" and "Editorial" used within the Task Force wiki do not correlate to the W3C Procces terms. All errata proposed by the Task Force fall under the definition of "Editorial Errata" as described in the [W3C Process Document](https://www.w3.org/2023/Process-20231103/).
