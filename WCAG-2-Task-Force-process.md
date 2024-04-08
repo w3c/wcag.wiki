@@ -95,3 +95,8 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * **Bug fix**:  Trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc. will be reported in the PR, but the work will be done as the errors are found.
 
 * **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
+
+### Errata
+All changes to the [specification](https://www.w3.org/TR/WCAG22) should appear in the [Errata](https://www.w3.org/WAI/WCAG22/errata/). Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) do not.
+
+Non-normative changes to the specification, such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes will appear in the [Editorial Errata section](https://www.w3.org/WAI/WCAG22/errata/#editorial). Normative changes will appear in the [Substantive section](https://www.w3.org/WAI/WCAG22/errata/#substantive)
