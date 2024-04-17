@@ -107,9 +107,12 @@ IMPORTANT: The "Substantive" label used in the task force github process is not 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
 1.Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected)
+
 <img width="337" alt="image" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
+
 That will put it in the project as "No status"
 ## Issue is not an issue
 Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned"
+
 <img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
 
