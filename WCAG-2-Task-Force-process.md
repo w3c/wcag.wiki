@@ -121,8 +121,9 @@ If an issue seems to have a related PR that has been merged
 1. Validate that the change has been published on WCAG 2.2
 1. Click 'Close'
 
-If the issue does not seem to exist anymore
-1. Write a comment such as "This issue does not appear to exist on the WCAG 2.2 pages" and Close.
+If the issue appears to be resolved
+1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
+1. Click 'Close'
 
 ## Issue is not an issue
 Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
