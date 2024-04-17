@@ -127,9 +127,11 @@ If the issue appears to be resolved
 
 ## Unclear if resolved
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener, or by the passage of time.
-If the issue seems addressed:
-1. "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
-1. If the issue is just stale or the status seems unclear, @ the issue opener "Is this still an issue? Please provide any update, or close if it is no longer an issue."
+If in doubt, we recommend closing with an option for the user to reopen. It just closes the cycle. But if on balance you consider the issue may be unresolved, given the owner a chance to respond.
+1. If the issue seems addressed, comment: "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
+1. If the issue is just stale or the status seems unclear
+    1. "@[owner], is this still an issue? Please provide any update, or close if it is no longer an issue."
+    1. Set label as "Inactive, close soon"
 
 
 ## Issue is not an issue
