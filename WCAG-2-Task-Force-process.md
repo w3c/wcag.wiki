@@ -116,7 +116,7 @@ Some issues may have been effectively resolved but not closed.
 ### Issue contains "Official Working Group response"
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
-### Issue appears to be done
+### Issue appears to be addressed
 If an issue seems to have a related PR that has been merged
 1. Validate that the change has been published on WCAG 2.2
 1. Click 'Close'
@@ -124,6 +124,13 @@ If an issue seems to have a related PR that has been merged
 If the issue appears to be resolved
 1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
 1. Click 'Close'
+
+### Discussion seems to address issue; no updates in some time
+Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener, or by time passed.
+If the issue seems addressed:
+1. "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
+1. If the issue is just stale or the status seems unclear, @ the issue opener "Is this still an issue? Please provide any update, or close if it is no longer an issue."
+
 
 ## Issue is not an issue
 Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
