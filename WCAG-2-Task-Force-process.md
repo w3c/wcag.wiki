@@ -125,7 +125,7 @@ If the issue appears to be resolved
 1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
 1. Click 'Close'
 
-### Potentially resolved but unclear: discussion may address issue OR no updates in some time
+## Unclear if resolved
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener, or by the passage of time.
 If the issue seems addressed:
 1. "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
