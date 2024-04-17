@@ -106,13 +106,31 @@ IMPORTANT: The "Substantive" label used in the task force github process is not 
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
-1.Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected)
+
+1. Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected). That will put it in the project as "No status".
 
 <img width="337" alt="image" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
 
-That will put it in the project as "No status"
+## Issue appears resolved
+Some issues may have been effectively resolved but not closed.
+### Issue contains "Official Working Group response"
+1. Ensure it is labelled with "Response only", where appropriate.
+1. Choose the "Close" button (the default option is Completed)
+### Issue appears to be done
+If an issue seems to have a related PR that has been merged
+1. Validate that the change has been published on WCAG 2.2
+1. Click 'Close'
+
+If the issue does not seem to exist anymore
+1. Write a comment such as "This issue does not appear to exist on the WCAG 2.2 pages" and Close.
+
 ## Issue is not an issue
-Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned"
+Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
 
 <img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
+
+## Issue is dupe, stale or will not be acted on
+If an issue is a duplicate of another issue, is old and seems to have no point (stale), or will otherwise not be acted on:
+1. Write a short comment (e.g., "Duplicate of #")
+2. Choose 'Close as not planned', as in prior case.
 
