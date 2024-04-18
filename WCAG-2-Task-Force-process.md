@@ -117,12 +117,13 @@ In addition to this process, it is important to emphasize that the TF contemplat
 
 My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the 
 
-I am going to argue that editorial errata can and should be immediately incorporated into the standard _without_ an updated version date. Any substantive changes m
+My argument is that editorial errata (everything on the first row) can and should be immediately incorporated into the standard _without_ an updated version date. The reason: they do not alter anyone's interpretation. There is even very clear language that "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" (meaning the editorial). 
+
 
 | Errata section | Informative docs | Informative parts of normative docs | Normative parts of normative docs
 | ------------- | ------------- | --- | --- |
 | Editorial | Not listed in errata  | Listed | Listed + CFC |
-| Substantive | Not listed (and not anticipated)  | Listed + CFC (but not anticipated) | Listed + CFC |
+| Substantive | Not listed (and not anticipated)  | Listed + CFC | Listed + CFC |
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
