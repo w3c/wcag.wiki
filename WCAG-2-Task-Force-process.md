@@ -104,7 +104,7 @@ Non-normative changes to the specification -- such as the introductory material,
 IMPORTANT: The "Substantive" label used in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
 
 ### MIKE'S PROPOSED PROCESS
-The W3C divides its erratum process between what it terms "editorial" and "substantive". These match fairly closely to the labels in the TF.
+The W3C divides its erratum process between what it terms "editorial" and "substantive". These match very closely to the [WCAG errata document](https://www.w3.org/WAI/WCAG22/errata/), and fairly closely to the labels in the TF.
 
 * Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
 
