@@ -120,12 +120,14 @@ In addition to this process, it is important to emphasize that the TF contemplat
 | Editorial | Not listed in errata  | **Listed** in errata | **Listed** + CFC |
 | Substantive | Not listed in errata | **Listed** + CFC | **Listed** + CFC |
 
-My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the w3c language on what constitutes Editorial changes -- "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" -- then we will be biasing to mark any changes to TR material as Substantive. 
+My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the w3c language on what constitutes Editorial changes -- "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" -- then we will be biasing to mark any changes to TR material as Substantive where _anyone_ votes 0, for instance. 
 
 It follows, then, that editorial errata (everything on the first row) can and should be immediately incorporated into the standard _without_ an updated version date. The reason:
 1. They do not alter anyone's interpretation
 1. They fix something, which everyone benefits from
-1. TR changes are date stamped and recorded as part of the Errata page.
+1. TR changes are date stamped and recorded as part of the Errata page, so a record exists of each change
+
+Substantive changes would be published as a date-stamped update, I suggest annually.
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
