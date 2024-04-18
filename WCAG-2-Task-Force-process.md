@@ -16,7 +16,7 @@ As a very brief overview:
 - If either stage is not approved, it goes back to drafting.
 - If approved by both, it is merged / closed.
 
-## Weekly
+## Weekly tasks
 
 ### Facilitators manage incoming issues and the board:
 
@@ -36,11 +36,11 @@ As a very brief overview:
     1. label them as _Bug Fix_, _Editorial_, or _Substantive_
 1. Review and comment on other’s items with a **Drafted** status, including self-assigning as a Reviewer.
 
-## At weekly meetings:
+### Meetings:
 1. Appoint a scribe (often Co-facilitator for now).
 2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
 
-### Standing Agenda
+#### Standing Agenda
 1. Review ‘For discussion’ items
 2. Review ‘Drafted’ items (30 min), either:
    1. move back to **In progress**, with more work to do
@@ -51,7 +51,7 @@ As a very brief overview:
 
 [Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
 
-## Post TF meeting:
+### Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
