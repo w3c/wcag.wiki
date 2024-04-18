@@ -4,7 +4,7 @@ Compared to other task forces, substantially more issues exist, and a greater nu
 
 Most of the work gets done on GitHub; if there is an impasse, or decisions needed by AGWG, it will be escalated to a WG meeting.
 
-## Overview
+# Overview
 
 ![Process overview diagram, explained below.](https://github.com/w3c/wcag/assets/216630/4e36093d-82d0-4b18-bb70-400cac6d908e)
 
@@ -16,9 +16,9 @@ As a very brief overview:
 - If either stage is not approved, it goes back to drafting.
 - If approved by both, it is merged / closed.
 
-## Weekly tasks
+# Weekly tasks
 
-### Facilitators manage incoming issues and the board:
+## Facilitators manage incoming issues and the board:
 
 1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage [which we need to define, including potentially moving some issues to discussions], add labels or comments as appropriate.
 2. Monitor stale items on the board and encourage the progression of issues.
@@ -26,7 +26,7 @@ As a very brief overview:
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 5. Handle the merging of WG-approved PRs, and the recording of errata.
 
-### Participants review the board:
+## Participants review the board:
 
 1. Examine the **To Do** issues on the project board.
    1. If they see one they are interested in, self-assign it.
@@ -36,11 +36,11 @@ As a very brief overview:
     1. label them as _Bug Fix_, _Editorial_, or _Substantive_
 1. Review and comment on other’s items with a **Drafted** status, including self-assigning as a Reviewer.
 
-### Meetings:
+## Meetings:
 1. Appoint a scribe (often Co-facilitator for now).
 2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
 
-#### Standing Agenda
+### Standing Agenda
 1. Review ‘For discussion’ items
 2. Review ‘Drafted’ items (30 min), either:
    1. move back to **In progress**, with more work to do
@@ -51,11 +51,11 @@ As a very brief overview:
 
 [Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
 
-### Post TF meeting:
+## Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
-## Project board columns
+# Project board columns
 
 The project board uses the following columns for managing the status of issues/PRs:
 * **To do**: Items picked by the facilitators to prioritize items from the backlog.
@@ -69,7 +69,7 @@ The project board uses the following columns for managing the status of issues/P
 
 Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
-## Approval process for changes:
+# Approval process for changes:
 
 * Send a summary email every 2 weeks (generally on a monday).
   * To the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
@@ -84,7 +84,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * Anything which cannot be resolved (get consensus) in the github thread will be placed on the **For discussion** column and included in a meeting agenda 
 * Any proposed normative change will be tagged as both Normative and Erratum Raised and brought to an AG meeting.
 
-### Levels of issue/change:
+## Levels of issue/change:
 
 * **Normative**: Changes to the normative text of the specification, as defined in [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements), which would individually be escalated to the chairs as a Normative Erratum Raised and go through a CFC process.
 
@@ -96,7 +96,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 * **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
 
-### Errata changes
+## Errata changes
 All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
 
 Non-normative changes to the specification -- such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes -- will appear in the [Editorial Errata subsection](https://www.w3.org/WAI/WCAG22/errata/#editorial). Normative changes that are listed in the first two subsections of [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes) will also appear under the Editorial Errata subsection.
