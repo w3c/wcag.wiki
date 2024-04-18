@@ -70,21 +70,7 @@ As a very brief overview:
 * Anything which cannot be resolved (get consensus) in the github thread will be placed on the **For discussion** column and included in a meeting agenda 
 * Any proposed normative change will be tagged as both Normative and Erratum Raised and brought to an AG meeting.
 
-## Project board columns
-
-The project board uses the following columns for managing the status of issues/PRs:
-* **To do**: Items picked by the facilitators to prioritize items from the backlog.
-* **In progress**: Items being actively worked-on, must already be assigned to someone.
-* **Drafted**: Items ready for TF review, things to discuss at the next meeting.
-* **Ready for approval**: Items queued for AG approval.
-* **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
-* **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
-* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
-* **Done**: Everything merged or completed.
-
-Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
-
-## Levels of issue/change:
+### Levels of issue/change:
 
 * **Normative**: Changes to the normative text of the specification, as defined in [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements), which would individually be escalated to the chairs as a Normative Erratum Raised and go through a CFC process.
 
@@ -103,6 +89,19 @@ Non-normative changes to the specification -- such as the introductory material,
 
 IMPORTANT: The "Substantive" label used in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
 
+## Project board columns
+
+The project board uses the following columns for managing the status of issues/PRs:
+* **To do**: Items picked by the facilitators to prioritize items from the backlog.
+* **In progress**: Items being actively worked-on, must already be assigned to someone.
+* **Drafted**: Items ready for TF review, things to discuss at the next meeting.
+* **Ready for approval**: Items queued for AG approval.
+* **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
+* **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
+* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
+* **Done**: Everything merged or completed.
+
+Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
