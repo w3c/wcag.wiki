@@ -119,6 +119,10 @@ My position is that the WG and TF are careful to ensure that changes to non-norm
 
 I am going to argue that editorial errata can and should be immediately incorporated into the standard _without_ an updated version date. Any substantive changes m
 
+| Errata section | Informative docs | Informative parts of normative docs | Normative parts of normative docs
+| ------------- | ------------- | --- | --- |
+| Editorial | Not listed in errata  | Listed | Listed + CFC |
+| Substantive | N/A  | Not allowed | Listed + CFC |
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
