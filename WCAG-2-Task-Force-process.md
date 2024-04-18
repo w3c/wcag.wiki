@@ -101,7 +101,7 @@ All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be adde
 
 Non-normative changes to the specification -- such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes -- will appear in the [Editorial Errata subsection](https://www.w3.org/WAI/WCAG22/errata/#editorial). Normative changes that are listed in the first two subsections of [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes) will also appear under the Editorial Errata subsection.
 
-IMPORTANT: The "Substantive" label used in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
+IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
 
 ### MIKE'S PROPOSED PROCESS
 The W3C divides its erratum process between what it terms "editorial" and "substantive". These match very closely to the [WCAG errata document](https://www.w3.org/WAI/WCAG22/errata/), and fairly closely to the labels in the TF.
