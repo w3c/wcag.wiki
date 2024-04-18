@@ -127,7 +127,8 @@ It follows, then, that editorial errata (everything on the first row) can and sh
 1. They fix something, which everyone benefits from
 1. TR changes are date stamped and recorded as part of the Errata page, so a record exists of each change
 
-Substantive changes would appear on the errata page as soon as they pass CFC, and would be part of the editor's draft(?), but would only be published in the TR as a date-stamped update annually(?).
+Substantive changes would appear on the errata page as soon as they pass CFC, and would be part of the editor's draft(?), but would only be published in the TR as a date-stamped update annually(?). This is supported entirely by the existing document:
+> Substantive corrections are ... not to be considered normative until a new Recommendation is published following the [process to revise a Recommendation](https://www.w3.org/2018/Process-20180201/#revised-rec).
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
