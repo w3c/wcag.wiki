@@ -55,6 +55,20 @@ As a very brief overview:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
+## Project board columns
+
+The project board uses the following columns for managing the status of issues/PRs:
+* **To do**: Items picked by the facilitators to prioritize items from the backlog.
+* **In progress**: Items being actively worked-on, must already be assigned to someone.
+* **Drafted**: Items ready for TF review, things to discuss at the next meeting.
+* **Ready for approval**: Items queued for AG approval.
+* **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
+* **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
+* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
+* **Done**: Everything merged or completed.
+
+Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
+
 ## Approval process for changes:
 
 * Send a summary email every 2 weeks (generally on a monday).
@@ -88,20 +102,6 @@ All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be adde
 Non-normative changes to the specification -- such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes -- will appear in the [Editorial Errata subsection](https://www.w3.org/WAI/WCAG22/errata/#editorial). Normative changes that are listed in the first two subsections of [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes) will also appear under the Editorial Errata subsection.
 
 IMPORTANT: The "Substantive" label used in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
-
-## Project board columns
-
-The project board uses the following columns for managing the status of issues/PRs:
-* **To do**: Items picked by the facilitators to prioritize items from the backlog.
-* **In progress**: Items being actively worked-on, must already be assigned to someone.
-* **Drafted**: Items ready for TF review, things to discuss at the next meeting.
-* **Ready for approval**: Items queued for AG approval.
-* **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
-* **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
-* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
-* **Done**: Everything merged or completed.
-
-Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
