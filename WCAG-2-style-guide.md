@@ -6,7 +6,7 @@ For commonly used constructs not covered in the WAI guide, the following style a
 
 ### Figures and illustrations
 
-In figure captions and references, spell out the word _figure_, numbering illustrations sequentially within the document. Separate the figure number from the captions only by a space, then capitalize of the first word of the caption. Captions are generally written as sentences with terminating punctuation. Do not use a period if the caption is only a sentence fragment.
+In figure captions and references, spell out the word _figure_, numbering illustrations sequentially within the document. Separate the figure number from the captions only by a space, then capitaliz the first word of the caption. Captions are generally written as sentences with terminating punctuation. Do not use a period if the caption is only a sentence fragment.
 
 #### Example
 
