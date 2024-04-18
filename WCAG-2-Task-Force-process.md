@@ -115,15 +115,18 @@ In addition to this process, it is important to emphasize that the TF contemplat
 1. Non-normative changes to normative documents ("Introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes", see [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements))
 1. Normative changes to normative documents
 
-My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the 
+My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the w3c language on what constitutes Editorial changes -- "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" -- then we will be biasing to mark any changes to TR material as Substantive. 
 
-My argument is that editorial errata (everything on the first row) can and should be immediately incorporated into the standard _without_ an updated version date. The reason: they do not alter anyone's interpretation. There is even very clear language that "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" (meaning the editorial). 
+It follows, then, that editorial errata (everything on the first row) can and should be immediately incorporated into the standard _without_ an updated version date. The reason:
+1. They do not alter anyone's interpretation
+1. They fix something, which everyone benefits from
+1. TR changes are date stamped and recorded as part of the Errata page.
 
 
 | Errata section | Informative docs | Informative parts of normative docs | Normative parts of normative docs
 | ------------- | ------------- | --- | --- |
-| Editorial | Not listed in errata  | Listed | Listed + CFC |
-| Substantive | Not listed (and not anticipated)  | Listed + CFC | Listed + CFC |
+| Editorial | Not listed in errata  | **Listed** in errata | **Listed** + CFC |
+| Substantive | Not listed (and not anticipated)  | **Listed** + CFC | **Listed** + CFC |
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
