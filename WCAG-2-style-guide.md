@@ -21,7 +21,7 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 
 <dl>
 <dt>success criterion, success criteria</dt>
-<dd>Both the singular and plural terms should only be used capitalized when used in combination with the number of a success criterion, which frequently occurs as part of a link name (e.g., "Refer to Success Criterion 2.2.1").
+<dd>Both the singular and plural terms should only be used capitalized in combination with the number of a success criterion, which frequently occurs as part of a link name (e.g., "Refer to Success Criterion 2.2.1").
  Where either term stands along (without the number), use lower case (e.g., "This success criterion is...")</dd>
 </dl>
 
