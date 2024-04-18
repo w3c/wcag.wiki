@@ -20,8 +20,9 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 #### S
 
 <dl>
-<dt>Success Criterion, Success Criteria</dt>
-<dd>always capitalize (this is contrary to WAI style, but is the long-standing practice for AG WG documents)</dd>
+<dt>success criterion, success criteria</dt>
+<dd>Both the singular and plural terms should only be used capitalized when used in combination with the number of a success criterion, which frequently occurs as part of a link name (e.g., "Refer to Success Criterion 2.2.1").
+ Where either term stands along (without the number), use lower case (e.g., "This success criterion is...")</dd>
 </dl>
 
 #### W
@@ -29,5 +30,5 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 <dl>
 <dt>web</dt>
 <dd>lowercase <em>except</em> if proper noun meaning World Wide Web</dd>
-<dd>use webpage, website (not web page, website)</dd>
+<dd>use webpage, website (not web page, web site)</dd>
 </dl>
