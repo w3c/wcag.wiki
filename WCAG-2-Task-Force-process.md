@@ -103,6 +103,23 @@ Non-normative changes to the specification -- such as the introductory material,
 
 IMPORTANT: The "Substantive" label used in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
 
+### MIKE'S PROPOSED PROCESS
+The W3C divides its erratum process between what it terms "editorial" and "substantive". These match fairly closely to the labels in the TF.
+
+Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
+
+Substantive changes are those that _may_ affect conformance, by making something ambiguous less ambiguous or altering whether a specific situation is or is not in conformance. (The W3C process also includes the addition or removal of requirements under substantive; however, this is completely out of scope for the TF.)
+
+In addition to this process, it is important to emphasize that the TF contemplates changes in three scenarios:
+1. Changes to non-normative documents (Understanding, General and Sufficient Techniques)
+1. Non-normative changes to normative documents ("Introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes", see [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements))
+1. Normative changes to normative documents
+
+My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the 
+
+I am going to argue that editorial errata can and should be immediately incorporated into the standard _without_ an updated version date. Any substantive changes m
+
+
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
 
