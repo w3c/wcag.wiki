@@ -122,7 +122,7 @@ I am going to argue that editorial errata can and should be immediately incorpor
 | Errata section | Informative docs | Informative parts of normative docs | Normative parts of normative docs
 | ------------- | ------------- | --- | --- |
 | Editorial | Not listed in errata  | Listed | Listed + CFC |
-| Substantive | Not listed (and not anticipated)  | Listed (but not anticipated) | Listed + CFC |
+| Substantive | Not listed (and not anticipated)  | Listed + CFC (but not anticipated) | Listed + CFC |
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
