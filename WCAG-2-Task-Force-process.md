@@ -106,9 +106,9 @@ IMPORTANT: The "Substantive" label used in the task force github process is not 
 ### MIKE'S PROPOSED PROCESS
 The W3C divides its erratum process between what it terms "editorial" and "substantive". These match fairly closely to the labels in the TF.
 
-Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
+* Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
 
-Substantive changes are those that _may_ affect conformance, by making something ambiguous less ambiguous or altering whether a specific situation is or is not in conformance. (The W3C process also includes the addition or removal of requirements under substantive; however, this is completely out of scope for the TF.)
+* Substantive changes are those that _may_ affect conformance, by making something ambiguous less ambiguous or altering whether a specific situation is or is not in conformance. (The W3C process also includes the addition or removal of requirements under substantive; however, this is completely out of scope for the TF.)
 
 In addition to this process, it is important to emphasize that the TF contemplates changes in three scenarios:
 1. Changes to non-normative documents (Understanding, General and Sufficient Techniques)
