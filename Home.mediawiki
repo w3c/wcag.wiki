@@ -2,7 +2,7 @@ This repository is home to the WCAG 2.0, 2.1 and 2.2 source documents for the WC
 
 [https://www.w3.org/TR/WCAG20 WCAG 2.0], [https://www.w3.org/TR/WCAG21 WCAG 2.1], and [http://www.w3.org/TR/WCAG22 WCAG 2.2] are stable Web Standards that are not changing. However, the [https://www.w3.org/WAI/WCAG21/Techniques/ Techniques for WCAG] and [https://www.w3.org/WAI/WCAG21/Understanding/ Understanding WCAG] are updated regularly.
 
-Your comments on WCAG may be used for an errata (documenting errors), for updating Understanding WCAG and Techniques for WCAG, or for informing the next generation of accessibility standards and guidelines.
+Your comments on WCAG may be used for an erratum (documenting an error), for updating Understanding WCAG and Techniques for WCAG, or for informing the next generation of accessibility standards and guidelines.
 
 The issues are reviewed and dealt with by the WCAG 2.x task force within the Accessibility Guidelines working group. 
 
