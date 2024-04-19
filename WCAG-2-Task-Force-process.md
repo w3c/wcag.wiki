@@ -25,6 +25,7 @@ As a very brief overview:
 3. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., "Closes #issueNumber") the PR should be add to the Project, and the Issue should be removed. If the PR does not close the issue, both the PR and Issue remain on the Project board.
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 5. Handle the merging of WG-approved PRs, and the recording of errata.
+6. Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon")
 
 
 ## Participants review the board:
@@ -55,7 +56,6 @@ As a very brief overview:
 ## Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
-* Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon")
 
 # Project board columns
 
