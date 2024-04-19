@@ -48,7 +48,7 @@ As a very brief overview:
    1. move back to **In progress**, with more work to do
    1. move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved
    1. leave in **Drafted**, if discussion was not concluded satisfactorily
-1. Review [issues closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+no%3Aproject) and [project items closed](is:issue is:closed sort:updated-desc project:w3c/56).
+1. Review [issues closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+no%3Aproject) and [project items closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+project%3Aw3c%2F56+).
 1. Review ‘To do’.
 1. Time permitting, items of interest to participants, including open discussions.
 
