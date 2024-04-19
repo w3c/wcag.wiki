@@ -139,7 +139,7 @@ There are a number of situations where it may be determined that an issue does n
 
 ## Issue appears resolved
 Some issues may have been effectively resolved but not closed.
-### Issue contains "Official Working Group response"
+### Issue contains "Official Working Group response" (not "draft")
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
 ### Issue appears to be addressed
