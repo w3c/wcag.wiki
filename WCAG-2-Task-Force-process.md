@@ -152,7 +152,7 @@ Some issues may have been effectively resolved but not closed.
   1. Click 'Close'
 
 ## Unclear if resolved
-Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener, or by the passage of time.
+Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener/owner, or by the passage of time.
 If in doubt, we recommend closing with an option for the user to reopen. But if on balance you consider the issue may be unresolved, given the owner a chance to respond.
 1. If the issue seems addressed, comment: "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
 1. If the issue is just stale or the status seems unclear
