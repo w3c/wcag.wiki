@@ -26,6 +26,7 @@ As a very brief overview:
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 5. Handle the merging of WG-approved PRs, and the recording of errata.
 
+
 ## Participants review the board:
 
 1. Examine the **To Do** issues on the project board.
@@ -54,6 +55,7 @@ As a very brief overview:
 ## Post TF meeting:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
+* Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon")
 
 # Project board columns
 
@@ -143,7 +145,8 @@ Some issues may have been effectively resolved but not closed.
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
 ### Issue appears to be addressed
-* If an issue seems to have a related PR that has been merged
+* If an issue has a related PR that has been merged (i.e., the PR is cited in the issue)
+  1. Validate that the PR addresses the issue (and not just part of it)
   1. Validate that the change has been published on WCAG 2.2
   1. Click 'Close'
 
@@ -153,7 +156,7 @@ Some issues may have been effectively resolved but not closed.
 
 ## Unclear if resolved
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener/owner, or by the passage of time.
-If in doubt, we recommend closing with an option for the user to reopen. But if on balance you consider the issue may be unresolved, given the owner a chance to respond.
+If in doubt, we recommend closing with an option for the user to reopen. But if on balance you consider the issue may be unresolved, give the owner a chance to respond.
 1. If the issue seems addressed, comment: "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
 1. If the issue is just stale or the status seems unclear
     1. "@[owner], is this still an issue? Please provide any update, or close if it is no longer an issue."
