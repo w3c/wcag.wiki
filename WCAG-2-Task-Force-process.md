@@ -143,13 +143,13 @@ Some issues may have been effectively resolved but not closed.
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
 ### Issue appears to be addressed
-If an issue seems to have a related PR that has been merged
-1. Validate that the change has been published on WCAG 2.2
-1. Click 'Close'
+* If an issue seems to have a related PR that has been merged
+  1. Validate that the change has been published on WCAG 2.2
+  1. Click 'Close'
 
-If the issue appears to be resolved
-1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
-1. Click 'Close'
+* If the issue appears to be resolved
+  1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
+  1. Click 'Close'
 
 ## Unclear if resolved
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener, or by the passage of time.
