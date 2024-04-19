@@ -44,12 +44,13 @@ As a very brief overview:
 
 ### Standing Agenda
 1. Review ‘For discussion’ items
-2. Review ‘Drafted’ items (30 min), either:
+1. Review ‘Drafted’ items (30 min), either:
    1. move back to **In progress**, with more work to do
    1. move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved
    1. leave in **Drafted**, if discussion was not concluded satisfactorily
-3. Review ‘To do’.
-4. Time permitting, items of interest to participants, including open discussions.
+1. Review [issues closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc).
+1. Review ‘To do’.
+1. Time permitting, items of interest to participants, including open discussions.
 
 [Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
 
