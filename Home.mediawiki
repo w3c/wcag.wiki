@@ -8,7 +8,7 @@ The issues are reviewed and dealt with by the WCAG 2.x task force within the Acc
 
 The [https://github.com/w3c/wcag/wiki/WCAG-2-Task-Force-process process for the task force] is documented.
 
-The meetings are in the [https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/ calendar], you'll need to be logged in to get the Zoom link.  During calls, we mostly work via the [https://github.com/orgs/w3c/projects/56/ Project board] (requires a login).
+The meetings are in the [https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/ calendar], you'll need to be logged in to get the Zoom link.  During calls, we mostly work via the [https://github.com/orgs/w3c/projects/56/ Project board] (requires a login). Agenda notices and discussions are sent to the [https://lists.w3.org/Archives/Public/public-wcag2-issues/ publicly available email list].
 
 == Commenting on WCAG documents with GitHub ==
 
