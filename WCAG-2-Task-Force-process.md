@@ -100,14 +100,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
 
 ## Errata changes
-All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
-
-Non-normative changes to the specification -- such as the introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes -- will appear in the [Editorial Errata subsection](https://www.w3.org/WAI/WCAG22/errata/#editorial). Normative changes that are listed in the first two subsections of [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes) will also appear under the Editorial Errata subsection.
-
-IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes".  
-
-### MIKE'S PROPOSED PROCESS
-The W3C divides its erratum process between what it terms "editorial" and "substantive". These match very closely to the [WCAG errata document](https://www.w3.org/WAI/WCAG22/errata/), and fairly closely to the labels in the TF.
+The W3C divides its erratum process (covered in [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes)) between what it terms "editorial" and "substantive". These match very closely to the [WCAG errata document](https://www.w3.org/WAI/WCAG22/errata/), and fairly closely to the labels in the TF _when used in combination with the Errata or ErratumRaised labels_.
 
 * Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
 
@@ -118,20 +111,21 @@ In addition to this process, it is important to emphasize that the TF contemplat
 1. Non-normative changes to normative documents ("Introductory material, appendices, sections marked as "non-normative", diagrams, examples, and notes", see [5.1 Interpreting Normative Requirements](https://www.w3.org/TR/WCAG22/#interpreting-normative-requirements))
 1. Normative changes to normative documents
 
+Taking these two concepts together helps understand which changes are listed on the Errata page, and how they become approved and published.
+
 | Errata section | Informative docs | Informative parts of normative docs | Normative parts of normative docs
 | ------------- | ------------- | --- | --- |
 | Editorial | Not listed in errata  | **Listed** in errata | **Listed** + CFC |
 | Substantive | Not listed in errata | **Listed** + CFC | **Listed** + CFC |
 
-My position is that the WG and TF are careful to ensure that changes to non-normative documents (Understanding, Techniques) do not constrain the normative specification. Further, if careful attention is paid to the w3c language on what constitutes Editorial changes -- "If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class" -- then we will be biasing to mark any changes to TR material as Substantive where _anyone_ votes 0, for instance. 
-
-It follows, then, that editorial errata (everything on the first row) can and should be immediately incorporated into the standard _without_ an updated version date. The reason:
-1. They do not alter anyone's interpretation
-1. They fix something, which everyone benefits from
-1. TR changes are date stamped and recorded as part of the Errata page, so a record exists of each change
-
-Substantive changes would appear on the errata page as soon as they pass CFC, and would be part of the editor's draft(?), but would only be published in the TR as a date-stamped update annually(?). This is supported entirely by the existing document:
+The incorporation of errata into the TR document is fairly straightforward. Any kind of change to the TR except clear technical gaffs (broken links, broken CSS, broken code) can only be published as part of a date-stamped re-publish. This includes non-normative changes to the TR document. Going forward, the intention is to do an annual republish of the document. Where substantive corrections exist, they may need to go through an additional process
 > Substantive corrections are ... not to be considered normative until a new Recommendation is published following the [process to revise a Recommendation](https://www.w3.org/2018/Process-20180201/#revised-rec).
+
+Any form of correction for the normative document will be listed in its appropriate category on the errata page as soon as it is approved by the working group (through a CFC for most of these changes). It has not been clarified whether these appear in the editor's draft.
+
+All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
+
+IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes". This is because we use the same classification for informative documents. So "Substantive"+ "Understanding" or "Technique" denotes a change that can be implemented as soon as it receives WG approval.
 
 # Closing issues directly
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
