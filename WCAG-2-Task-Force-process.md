@@ -118,12 +118,12 @@ Taking these two concepts together helps understand which changes are listed on 
 | Editorial | Not listed in errata  | **Listed** in errata | **Listed** + CFC |
 | Substantive | Not listed in errata | **Listed** + CFC | **Listed** + CFC |
 
+All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
+
 The incorporation of errata into the TR document is fairly straightforward. Any kind of change to the TR except clear technical gaffs (broken links, broken CSS, broken code) can only be published as part of a date-stamped re-publish. This includes non-normative changes to the TR document. Going forward, the intention is to do an annual republish of the document. Where substantive corrections exist, they may need to go through an additional process
 > Substantive corrections are ... not to be considered normative until a new Recommendation is published following the [process to revise a Recommendation](https://www.w3.org/2018/Process-20180201/#revised-rec).
 
 Any form of correction for the normative document will be listed in its appropriate category on the errata page as soon as it is approved by the working group (through a CFC for most of these changes). It has not been clarified whether these appear in the editor's draft.
-
-All changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
 
 IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes". This is because we use the same classification for informative documents. So "Substantive"+ "Understanding" or "Technique" denotes a change that can be implemented as soon as it receives WG approval.
 
