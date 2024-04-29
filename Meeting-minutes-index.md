@@ -2,7 +2,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2024
 
-- [2024-04-26](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9024)
+- [2024-04-26](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9026)
 - [2024-04-19](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9019)
 - [2024-04-12](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9012)
 - [2024-04-05](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9005)
