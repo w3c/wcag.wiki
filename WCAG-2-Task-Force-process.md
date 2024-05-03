@@ -26,6 +26,7 @@ As a very brief overview:
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 5. Handle the merging of WG-approved PRs, and the recording of errata.
 6. Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon")
+7. Check that issues closed on the repo are properly captured in the project, where effort of TF members was involved (e.g., search for "is:issue is:closed no:project", and where no PR is in milestone column.)
 
 
 ## Participants review the board:
