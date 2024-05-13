@@ -1,0 +1,25 @@
+=== Github step-by-step ===
+
+[[File:Github branch dropdown.png|frame|right]]
+
+'''Step 1:''' Go to the working branch (this is '''important'''!). E.g. To do anything to the 'Non-text contrast' document, select the non-text-contrast branch. From the main [https://github.com/w3c/wcag21 github page for WCAG 2.1], select the branch drop-down.
+
+==== Small, editorial updates ====
+
+For small updates you can edit the working branch.
+
+'''Step 2:''' Navigate to the understanding document, understanding > 21 > understanding-file.html
+
+'''Step 3:''' Click the edit button (pen icon, top right). Make your edits, and save it at the bottom by "Commit changes". Give it a little description of the changes made. 
+
+'''Step 4:''' Add a comment to the github issue for that document (links on this page), saying you've updated it.
+
+==== Significant updates ====
+
+For more significant edits (e.g. moving sections around) create a new branch to work in. '''Do step 1 first''', select the working branch.
+
+'''Step 2a:''' Select the branch drop down and start typing the name of the branch. E.g. 'non-text-contrast', but add your name at the end. E.g. 'non-text-contrast-alastair', and select 'Create new branch'.
+
+'''Step 3a:''' Navigate to the file and edit it. You may wish to copy-paste the whole thing into a text-editor, make changes, then copy back. Save changes by committing them.
+
+'''Step 4a:''' Create a pull request (link, top-right). Make sure the first option is the working branch (e.g. 'non-text-contrast') and the second is your new branch. It will also help to reference that pull request in the thread for the Understanding document. E.g. pull request 876 can be referenced by adding a comment that includes #876.
