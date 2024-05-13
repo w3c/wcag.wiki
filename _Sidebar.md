@@ -12,4 +12,6 @@
 
 * [Meeting minutes index](https://github.com/w3c/wcag/wiki/Meeting-minutes-index)
 
+* [Creating a PR](https://github.com/w3c/wcag/wiki/Creating-a-PR)
+
 * [Creating a PR: Building and previewing informative docs](https://github.com/w3c/wcag/wiki/Creating-a-PR:-Building-and-previewing-documents)
