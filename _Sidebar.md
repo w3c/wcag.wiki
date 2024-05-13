@@ -12,4 +12,4 @@
 
 * [Meeting minutes index](https://github.com/w3c/wcag/wiki/Meeting-minutes-index)
 
-* [Building and previewing informative docs](Building and previewing documents)
+* [Building and previewing informative docs](Making a change: Building and previewing documents)
