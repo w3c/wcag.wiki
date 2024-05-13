@@ -30,5 +30,4 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 <dl>
 <dt>web</dt>
 <dd>lowercase <em>except</em> if proper noun meaning World Wide Web</dd>
-<dd>use webpage, website (not web page, web site)</dd>
 </dl>
