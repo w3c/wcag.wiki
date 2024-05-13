@@ -18,4 +18,4 @@ For a change to a technique, you could use the technique number (for example "12
 1. Create a pull request (link, top-right). Make sure the first option is the working branch (e.g. 'main') and the second is your new branch. 
    1. Be sure that the PR comment includes a reference to the issue it is addressing. If you precede the reference with "resolves" or "closes", when the PR is merged, it will automatically close the related issue (e.g. "resolves #1234")
 
-1. If you are making a fairly complex change, [consider generating a preview copy](https://github.com/w3c/wcag/wiki/Creating-a-PR:-Building-and-previewing-documents)
+1. If you are making a fairly complex change, [consider generating a preview copy](https://github.com/w3c/wcag/wiki/Creating-a-PR:-Building-and-previewing-documents) and including it in your PR to make it easier for others to review
