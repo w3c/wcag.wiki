@@ -16,3 +16,4 @@ For a change to a technique, you could use the technique number (for example "12
 1. Make the changes using your editor. Save frequently. Commit the changes to main.
 
 1. Create a pull request (link, top-right). Make sure the first option is the working branch (e.g. 'main') and the second is your new branch. 
+   1. Be sure that the PR comment includes a reference to the issue it is addressing. If you precede the reference with "resolves" or "closes", when the PR is merged, it will automatically close the related issue
