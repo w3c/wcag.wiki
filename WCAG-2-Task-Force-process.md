@@ -1,6 +1,6 @@
 Predominantly informative WCAG 2.x content is worked on by The "WCAG 2" Task Force within the Accessibility Guidelines Working group.
 
-Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimise the process for efficient and transparent working. 
+Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimize the process for efficient and transparent working. 
 
 Most of the work gets done on GitHub; if there is an impasse, or decisions needed by AGWG, it will be escalated to a WG meeting.
 
@@ -25,25 +25,26 @@ As a very brief overview:
 3. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., "Closes #issueNumber") the PR should be add to the Project, and the Issue should be removed. If the PR does not close the issue, both the PR and Issue remain on the Project board.
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
 5. Handle the merging of WG-approved PRs, and the recording of errata.
-6. Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon")
+6. Periodically review github Issues labelled with certain criteria (e.g., "Inactive, close soon").  Issues that do have not been replied in over a year may be closed _without_ adding labels.
 7. Check that issues closed on the repo are properly captured in the project, where effort of TF members was involved (e.g., search for "is:issue is:closed no:project", and where no PR is in milestone column.)
-
 
 ## Participants review the board:
 
 1. Examine the **To Do** issues on the project board.
    1. If they see one they are interested in, self-assign it.
    2. When they begin working on it, change its status to **In Progress**.
-1. Shepherd PRs they created to completion, including incorporating feedback from WG review.
+1. Curate PRs they created to completion, including incorporating feedback from WG review.
     1. when ready to be reviewed by the group, change status changed to **Drafted**
     1. label them as _Bug Fix_, _Editorial_, or _Substantive_
 1. Review and comment on other’s items with a **Drafted** status, including self-assigning as a Reviewer.
 
 ## Meetings:
+
 1. Appoint a scribe (often Co-facilitator for now).
 2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
 
 ### Standing Agenda
+
 1. Review ‘For discussion’ items
 1. Review ‘Drafted’ items (30 min), either:
    1. move back to **In progress**, with more work to do
@@ -56,6 +57,7 @@ As a very brief overview:
 [Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
 
 ## Post TF meeting:
+
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
@@ -101,6 +103,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
 
 ## Errata changes
+
 The W3C divides its erratum process (covered in [6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20231103/#correction-classes)) between what it terms "editorial" and "substantive". These match very closely to the [WCAG errata document](https://www.w3.org/WAI/WCAG22/errata/), and fairly closely to the labels in the TF _when used in combination with the Errata or ErratumRaised labels_.
 
 * Editorial changes are those that involve either "No changes to text content" (fixing broken links, style sheets, or invalid markup) or "Changes that do not functionally affect interpretation of the document" (such as fixing and clarifying non-normative content, and fixing typos and grammatical errors that would not alter someone's interpretation of the requirement).
@@ -129,18 +132,24 @@ Any form of correction for the normative document will be listed in its appropri
 IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes". This is because we use the same classification for informative documents. So "Substantive"+ "Understanding" or "Technique" denotes a change that can be implemented as soon as it receives WG approval.
 
 # Closing issues directly
-There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved. In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue. So the first step is always:
+
+There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved.  In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue.  So the first step is always:
 
 1. Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected). That will put it in the project as "No status".
 
 <img width="337" alt="image" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
 
 ## Issue appears resolved
+
 Some issues may have been effectively resolved but not closed.
+
 ### Issue contains "Official Working Group response" (not "draft")
+
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
+
 ### Issue appears to be addressed
+
 * If an issue has a related PR that has been merged (i.e., the PR is cited in the issue)
   1. Validate that the PR addresses the issue (and not just part of it)
   1. Validate that the change has been published on WCAG 2.2
@@ -151,6 +160,7 @@ Some issues may have been effectively resolved but not closed.
   1. Click 'Close'
 
 ## Unclear if resolved
+
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener/owner, or by the passage of time.
 If in doubt, we recommend closing with an option for the user to reopen. But if on balance you consider the issue may be unresolved, give the owner a chance to respond.
 1. If the issue seems addressed, comment: "@[owner], the issue appears to be addressed in the comments, so we are closing this issue. Feel free to reopen and add additional information if you feel this is not resolved."
@@ -158,14 +168,18 @@ If in doubt, we recommend closing with an option for the user to reopen. But if 
     1. "@[owner], is this still an issue? Please provide any update, or close if it is no longer an issue."
     1. Set label as "Inactive, close soon"
 
-
 ## Issue is not an issue
+
 Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
 
 <img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
 
 ## Issue is dupe, stale or will not be acted on
+
 If an issue is a duplicate of another issue, is old and seems to have no point (stale), or will otherwise not be acted on:
 1. Write a short comment (e.g., "Duplicate of #")
 2. Choose 'Close as not planned', as in prior case.
 
+## Issue thread is very stale
+
+Issues that have not had any active conversation may be closed directly.  Anyone in the issues thread is welcome to reopen or create a new issue.
