@@ -11,3 +11,5 @@
 * [WCAG 3 parking lot considerations](https://github.com/w3c/wcag/wiki/WCAG-3-parking-lot-considerations-from-2.x)
 
 * [Meeting minutes index](https://github.com/w3c/wcag/wiki/Meeting-minutes-index)
+
+* [Building and previewing informative docs](Building and previewing documents)
