@@ -20,3 +20,9 @@ WCAG 2.x could use an editorial pass to remove “trigger” words.
 
 This use of “requires” is not intended to be read to mean that labels are only provided for fields that are marked as "required". The intent is that labels or instructions should exist for input fields.
 
+# Overly prescriptive requirements
+Some of the requirements can appear overly prescriptive in typical scenarios. This section captures potential examples.
+
+## Text always required in error identification
+There is already overlap between Error Identifcation and Error Description. Comments as part of https://github.com/w3c/wcag/pull/1651
+showed that there is some support for tightly scoped situations where, through use of programmatic indicators of error, text may not be necessary for the identification of errors, only for description.
