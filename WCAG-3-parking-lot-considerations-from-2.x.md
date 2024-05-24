@@ -34,3 +34,13 @@ The WCAG standard rarely specifies that an "equivalent" for something is in the 
 In common parlance, there is typically a distinction made between captions (a text-based synchronization with spoken dialogue, in the same language) and subtitles (a text-based synchronization with spoken dialogue, in a different language).
 It can be inferred that WCAG 2.x is intended to require an alternative using the same language, for captions and audio descriptions, but this is never stated. Similarly, it can be assumed that the requirement for sign language is expected to meet a regionally appropriate sign language (such as ASL for a United States production in English).
 Given that many streaming services provide many localization options, there may be multiple language versions of a video available -- both with subtitles and with dubbing (where the original dialogue is replaced by dialog in another language). It would be useful to specify which of these versions must meet the requirements of time-based media success criteria in order to meet the standard. It could be that a variant of something offered in a different language has a different threshold for conformance in a number of scenarios.
+
+## Missing Good sound quality for audio
+For audio only, and/or some video audio tracks eventually, we are still missing aWCAG A level criterion to control sound quality, which means;
+
+    * sufficent max volume,
+    * clearly distinguishable voices/other sounds.
+
+So far, we only have a WCAG AAA level criterion [1.4.7 Low or no background audio ](https://www.w3.org/TR/WCAG22/#low-or-no-background-audio)to control sound quality. Audio background is not the main problem we have to solve so far. You do not imagine the poor quality of audio we are receiveing today. This is huge problem for audio only... :-( It is less concerning in video audio tracks, though it highly depends a lot on the video type (professional vs amateur).
+
+We need the WCAG to help us solve this audio quality problem. reference #3861
