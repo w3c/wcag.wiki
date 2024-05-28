@@ -131,6 +131,41 @@ Any form of correction for the normative document will be listed in its appropri
 
 IMPORTANT: The "Substantive" label, when used alone (i.e, without "errata" or "normative") in the task force github process is not intended to equate to [Substantive Errata](https://www.w3.org/WAI/WCAG22/errata/#substantive) in the errata document, nor what the [W3C Process Document](https://www.w3.org/2023/Process-20231103/) describes as "substantive changes". This is because we use the same classification for informative documents. So "Substantive"+ "Understanding" or "Technique" denotes a change that can be implemented as soon as it receives WG approval.
 
+## Email template
+Subject: REVIEW - WCAG 2 proposed changes (due by [DATE])
+
+The following email outlines the updates proposed and implemented by the WCAG 2 Task Force. It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
+
+### Proposed normative change
+In addition to the non-normative changes in the sections below, the Task Force has identified a normative change for the Working Group. This is listed here to initiate a normative review process. It will be added to an upcoming call, and if the attending working group members are in general agreement, it will go through a CFC process.
+
+### How to provide feedback on the following changes
+For proposed substantive or editorial changes:
+1. Give a thumbs up on the pull request description to agree. (We are looking for >4)
+2. Or provide feedback in the Conversation to request changes
+
+Based on feedback, those changes will be merged or brought back for another review.
+
+For proposed draft responses to issues, give a thumbs up or comment.
+If you spot a problem with an implemented bug fix, open a new issue. 
+### Proposed substantive changes (changes that meaningfully add or alter existing non-normative guidance)
+
+### Proposed editorial changes (small improvements to language intended to clarify existing guidance)
+
+### Proposed responses to issues (for which we are not going to create a PR)
+None this cycle.
+
+### Implemented bug fixes (trivial editorial corrections such as typos and broken links)
+
+### How to participate in future task force work
+- Attend [Friday call](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/)
+- Participate asynchronously in [github discussions](https://github.com/w3c/wcag/discussions)
+- Self-assign issues on the [project board](https://github.com/orgs/w3c/projects/56/views/1)
+- Subscribe to Listserv:  [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org) 
+
+### Completed changes
+A table showing [all merged changes by date](https://github.com/orgs/w3c/projects/56/views/7)
+
 # Closing issues directly
 
 There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved.  In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue.  So the first step is always:
