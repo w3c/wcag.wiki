@@ -77,7 +77,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 # Approval process for changes:
 
-* Send a summary email every 2 weeks (generally on a monday). See [Email template](#Email template) 
+* Send a summary email every 2 weeks (generally on a monday). See [Email template](#email-template) 
   * To the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
   * Any follow-up discussion should be on the TF list only.
   * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
