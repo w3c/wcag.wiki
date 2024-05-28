@@ -149,14 +149,13 @@ Based on feedback, those changes will be merged or brought back for another revi
 For proposed draft responses to issues, give a thumbs up or comment.
 If you spot a problem with an implemented bug fix, open a new issue. 
 ### Proposed substantive changes (changes that meaningfully add or alter existing non-normative guidance)
-
+None this cycle.
 ### Proposed editorial changes (small improvements to language intended to clarify existing guidance)
-
+None this cycle.
 ### Proposed responses to issues (for which we are not going to create a PR)
 None this cycle.
-
 ### Implemented bug fixes (trivial editorial corrections such as typos and broken links)
-
+None this cycle.
 ### How to participate in future task force work
 - Attend [Friday call](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/)
 - Participate asynchronously in [github discussions](https://github.com/w3c/wcag/discussions)
