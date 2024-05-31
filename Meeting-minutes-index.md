@@ -2,13 +2,23 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2024
 
+### May
+
+- [2024-05-31](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9031)
+- [2024-05-24](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9024)
 - [2024-05-17](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9017)
 - [2024-05-10](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9010)
 - [2024-05-03](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9003)
+
+### April
+
 - [2024-04-26](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9026)
 - [2024-04-19](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9019)
 - [2024-04-12](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9012)
 - [2024-04-05](https://github.com/w3c/wcag/wiki/2024%E2%80%9004%E2%80%9005)
+
+### January thru March
+
 - [2024-03-22](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0010.html)
 - [2024-03-15](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0004.html)
 - [2024-03-08](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Mar/0003.html)
