@@ -5,7 +5,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 ### May
 
 - [2024-05-31](./2024%E2%80%9005%E2%80%9031)
-- [2024-05-24](./2024-05-24)
+- [2024-05-24](./2024%E2%80%9005%E2%80%9024)
 - [2024-05-17](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9017)
 - [2024-05-10](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9010)
 - [2024-05-03](https://github.com/w3c/wcag/wiki/2024%E2%80%9005%E2%80%9003)
