@@ -1,6 +1,8 @@
-Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.
+Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.  See [process](./WCAG-2-Task-Force-process) for more information.
 
 ## 2024
+
+[test](https://github.com/w3c/wcag/wiki/WCAG-2-Task-Force-process)
 
 ### May
 
