@@ -35,6 +35,12 @@ In common parlance, there is typically a distinction made between captions (a te
 It can be inferred that WCAG 2.x is intended to require an alternative using the same language, for captions and audio descriptions, but this is never stated. Similarly, it can be assumed that the requirement for sign language is expected to meet a regionally appropriate sign language (such as ASL for a United States production in English).
 Given that many streaming services provide many localization options, there may be multiple language versions of a video available -- both with subtitles and with dubbing (where the original dialogue is replaced by dialog in another language). It would be useful to specify which of these versions must meet the requirements of time-based media success criteria in order to meet the standard. It could be that a variant of something offered in a different language has a different threshold for conformance in a number of scenarios.
 
+## Time-based media requirements are free of references to quality.
+Another basic problem with all the time-base media criteria is that they do not specify anything qualitative, and very little from a technical perspective. For example, there is nothing to measure the quality of the captions or audio descriptions, or media alternative, or techniques to show General good practices.
+
+The lack of specific information has led to a number of issues being opened over what exactly should be in an audio description (e.g., https://github.com/w3c/wcag/issues/3806). There are many challenges to tackle in this area. For example, some users consider that verbatim captions should include "ahs", "ums" and speech habits; others want captions to be 'cleaned up'. 
+For audio descriptions, it is entirely unclear what level of verbosity audio descriptions should contain. Depending on technologies, there are potentially a number of different methods or sufficient techniques, such as the [options described in one comment](https://github.com/w3c/wcag/issues/1768#issuecomment-841926851).
+
 ## Missing Good sound quality for audio
 For audio only, and/or some video audio tracks eventually, we are still missing aWCAG A level criterion to control sound quality, which means;
 
@@ -44,3 +50,4 @@ For audio only, and/or some video audio tracks eventually, we are still missing 
 So far, we only have a WCAG AAA level criterion [1.4.7 Low or no background audio ](https://www.w3.org/TR/WCAG22/#low-or-no-background-audio)to control sound quality. Audio background is not the main problem we have to solve so far. You do not imagine the poor quality of audio we are receiveing today. This is huge problem for audio only... :-( It is less concerning in video audio tracks, though it highly depends a lot on the video type (professional vs amateur).
 
 We need the WCAG to help us solve this audio quality problem. reference #3861
+
