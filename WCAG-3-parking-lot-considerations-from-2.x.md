@@ -27,7 +27,7 @@ Some of the requirements can appear overly prescriptive in typical scenarios. Th
 There is already overlap between Error Identifcation and Error Description. Comments as part of https://github.com/w3c/wcag/pull/1651
 showed that there is some support for tightly scoped situations where, through use of programmatic indicators of error, text may not be necessary for the identification of errors, only for description.
 
-# Assumption of matching language/dialect is not explicit
+# Assumption of matching human language/dialect is not explicit
 The WCAG standard rarely specifies that an "equivalent" for something is in the same language/dialect (i.e., "mother tongue"), but that is clearly the assumption. This should be made explicit; this could potentially be made at a 'global' level, or it could be done on a per requirement basis.
 
 ## Time-based media lack language/dialect considerations
