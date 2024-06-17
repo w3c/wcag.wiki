@@ -70,7 +70,7 @@ The project board uses the following columns for managing the status of issues/P
 * **Ready for approval**: Items queued for AG approval.
 * **Sent for WG approval**: Items added to the email to the working group for approval. They stay in this column for two weeks, and are moved during the 2-week window or when it is finished.
 * **For discussion**: TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
-* **Fully reviewed**: Items ready to be merged. Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
+* **Fully reviewed**: Items ready to be merged (or in case of Response Only, to be modified by changing the comment wording "Draft Working Groups Response" to "Official...". Bug fixes agreed on by the TF, and issues/PRs reviewed by the AG. Can be listed in bi-weekly mail out, then moved to Done.
 * **Done**: Everything merged or completed.
 
 Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
