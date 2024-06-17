@@ -100,7 +100,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 * **Bug fix**:  Trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc. will be reported in the PR, but the work will be done as the errors are found.
 
-* **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation.
+* **Response-Only**: Draft comment on issue that does not result in a change to non-normative content or interpretation. The established process for this is that the words "*Draft Working Group Response*" appear in bold at the top of the comment that contains the proposed response. Typically the response is not in the first person, but is written as if coming from the working group. The item is given a label of "Response Only".
 
 ## Errata changes
 
