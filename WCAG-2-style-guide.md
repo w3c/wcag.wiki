@@ -13,6 +13,13 @@ In figure captions and references, spell out the word _figure_, numbering illust
 Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA).
 
 
+### References
+#### Links to definition
+If there is a definition, simply enclose the definition term in anchor tags and it will be properly formed on publish, e.g.,
+`<a>web page</a>`
+
+See https://github.com/w3c/wcag#definitions for more details.
+
 ### Word usage
 
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific word usage is being begun here.
