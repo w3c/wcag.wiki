@@ -14,7 +14,7 @@ Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a cont
 
 
 ### References
-#### Links to definition
+#### Links to definitions
 If there is a definition, simply enclose the definition term in anchor tags and it will be properly formed on publish, e.g.,
 `<a>web page</a>`
 
