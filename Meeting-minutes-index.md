@@ -1,9 +1,15 @@
-Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.  See [process](./WCAG-2-Task-Force-process) for more information.
+Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.  See [process](./WCAG-2-Task-Force-process) for more information.  Currently we [meet Fridays via Zoom 11:00 Eastern](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/) (login required).
 
 ## 2024
 
+### July
+
+- 2024-07-12
+- 2024-07-05
+
 ### June
 
+- [2024-06-28](./2024%E2%80%9006%E2%80%9028)
 - [2024-06-21](./2024%E2%80%9006%E2%80%9021)
 - [2024-06-14](./2024%E2%80%9006%E2%80%9014)
 - [2024-06-07](./2024%E2%80%9006%E2%80%9007)
