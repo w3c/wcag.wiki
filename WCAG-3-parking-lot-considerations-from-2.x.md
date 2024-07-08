@@ -42,12 +42,15 @@ The lack of specific information has led to a number of issues being opened over
 For audio descriptions, it is entirely unclear what level of verbosity audio descriptions should contain. Depending on technologies, there are potentially a number of different methods or sufficient techniques, such as the [options described in one comment](https://github.com/w3c/wcag/issues/1768#issuecomment-841926851).
 
 ## Missing Good sound quality for audio
-For audio only, and/or some video audio tracks eventually, we are still missing aWCAG A level criterion to control sound quality, which means;
+For audio only, and/or some video audio tracks eventually, we are still missing a WCAG A level criterion to control sound quality, which means;
 
-    * sufficent max volume,
+    * sufficient max volume,
     * clearly distinguishable voices/other sounds.
 
-So far, we only have a WCAG AAA level criterion [1.4.7 Low or no background audio ](https://www.w3.org/TR/WCAG22/#low-or-no-background-audio)to control sound quality. Audio background is not the main problem we have to solve so far. You do not imagine the poor quality of audio we are receiveing today. This is huge problem for audio only... :-( It is less concerning in video audio tracks, though it highly depends a lot on the video type (professional vs amateur).
+So far, we only have a WCAG AAA level criterion [1.4.7 Low or no background audio](https://www.w3.org/TR/WCAG22/#low-or-no-background-audio) to control sound quality. Audio background is not the main problem we have to solve so far. You do not imagine the poor quality of audio we are receiving today. This is huge problem for audio only... :-( It is less concerning in video audio tracks, though it highly depends a lot on the video type (professional vs amateur).
 
 We need the WCAG to help us solve this audio quality problem. reference #3861
+
+## Image formats
+We should use SVGs wherever possible in WCAG 3. This will improve the quality of the images and make updating them easier, as SVGs can be opened by numerous different editing applications. Where it's not possible to use SVGs, for example: an annotated screen grab of some UI, it would be good to require keeping the layered, editable, image somewhere. Admittedly, editing those would be harder depending on the availability of the original editing application.
 
