@@ -141,7 +141,7 @@ In addition to the non-normative changes in the sections below, the Task Force h
 
 ### How to provide feedback on the following changes
 For proposed substantive or editorial changes:
-1. Give a thumbs up on the pull request description to agree. (We are looking for >4)
+1. Give a thumbs up on the pull request description to agree. (We are looking for >4 +1 votes (activating the 👍 emoji) for substantive changes)
 2. Or provide feedback in the Conversation to request changes
 
 Based on feedback, those changes will be merged or brought back for another review.
