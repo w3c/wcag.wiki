@@ -86,7 +86,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 * AG has two weeks to comment on the PR or topic.
 * We will aim to deal with as much as possible asynchronously.
 * The Friday meeting can be time-boxed to discuss initial feedback, and we can make updates to improve the chance of approval.
-* Issues/PRs which have had at least 5 people review, primarily gained thumbs-ups, and for which no concrete objections remain, will be considered to have consensus.
+* Issues/PRs which have had at least 5 people give a thumbs-up or review (either through the github assign/review process or discussed on a task force call), for which no concrete objections remain, will be considered to have consensus.
 * Anything which cannot be resolved (get consensus) in the github thread will be placed on the **For discussion** column and included in a meeting agenda 
 * Any proposed normative change will be tagged as both Normative and Erratum Raised and brought to an AG meeting.
 
