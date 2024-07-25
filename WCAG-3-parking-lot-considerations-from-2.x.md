@@ -47,6 +47,7 @@ In common parlance, there is typically a distinction made between captions (a te
 It can be inferred that WCAG 2.x is intended to require an alternative using the same language, for captions and audio descriptions, but this is never stated. Similarly, it can be assumed that the requirement for sign language is expected to meet a regionally appropriate sign language (such as ASL for a United States production in English).
 Given that many streaming services provide many localization options, there may be multiple language versions of a video available -- both with subtitles and with dubbing (where the original dialogue is replaced by dialog in another language). It would be useful to specify which of these versions must meet the requirements of time-based media success criteria in order to meet the standard. It could be that a variant of something offered in a different language has a different threshold for conformance in a number of scenarios.
 
+# Time-based media quality
 ## Time-based media requirements are free of references to quality.
 Another basic problem with all the time-base media criteria is that they do not specify anything qualitative, and very little from a technical perspective. For example, there is nothing to measure the quality of the captions or audio descriptions, or media alternative, or techniques to show General good practices.
 
@@ -63,6 +64,7 @@ So far, we only have a WCAG AAA level criterion [1.4.7 Low or no background audi
 
 We need the WCAG to help us solve this audio quality problem. reference #3861
 
+# Other ideas
 ## Image formats
 We should use SVGs wherever possible in WCAG 3. This will improve the quality of the images and make updating them easier, as SVGs can be opened by numerous different editing applications. Where it's not possible to use SVGs, for example: an annotated screen grab of some UI, it would be good to require keeping the layered, editable, image somewhere. Admittedly, editing those would be harder depending on the availability of the original editing application.
 
