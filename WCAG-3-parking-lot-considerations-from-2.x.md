@@ -2,6 +2,18 @@ This is a place to list topics that are discovered from WCAG 2 issues that canno
 
 # General concepts
 ## Alternative version
+There are a number of situations where an alternative version is not an explicit way to meet a specific criterion (although it is identified as method to meet at the conformance level). Any situations where the alternative version can be met in-page should be documented on a case-by-case basis (and documented here).
+
+## Equivalent function
+Similar to to alternative version, there are several current requirements that do not provide an 'equivalent function' exception, which may be useful to designate
+
+## User agent exception
+There are a number of situations where the author cannot control behaviour. The appearance of visited/unvisited links is one (and how it relates to Use of Color). The failure of 2.1.1 Keyboard due to key press timing built into native select elements is another (wherein if a user types quickly enough the key presses are treated as a string of characters for repositioning within the list of options, or if typed more slowly, each character repositions to the first option starting with that character).
+
+Another potential exception could be around the appearance of placeholder text, and how it relates to Contrast (Minimum). The author cannot control the style of the placeholder text, and so it is worth discussing whether they are responsible for its appearance. The author _can_ decide whether to use placeholder text in many situations (although it can be harder than one might expect to prevent any placeholder text from appearing, down to having to designate an empty space " " as the placeholder text), so in this situation, a discussion can take place about the limitations of a user agent exception, but it would still be worthwhile considering the limits of author responsibility for a number of situations they cannot control.
+
+# Documentation
+
 ## Keyboard documentation
 As per https://github.com/w3c/wcag/pull/1642#pullrequestreview-1784175041 there is currently no requirement to document a non-conventional keyboard operation in WCAG. If it can be done by keyboard but a user cannot figure out, it is not a failure!
 
