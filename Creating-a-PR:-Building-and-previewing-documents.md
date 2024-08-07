@@ -5,7 +5,7 @@ The main spec is done separately (with Respec), this is only for the informative
 
 ### Eleventy Process (introduced July 2024)
 
-See https://github.com/w3c/wcag/tree/main/11ty#usage for full instructions on installation and running.
+See https://github.com/w3c/wcag/tree/main/11ty#usage for full instructions on installation and previewing locally.
 
 The short version:
 
@@ -13,51 +13,10 @@ The short version:
 2. Run `npm i` in the root of the repository
 3. Run `npm start` for a local development server, or `npm run build` to generate all files under `_site`
 
-### Ant Process (deprecated)
+### Ant Process (removed)
 
-This build process is now superseded by the Eleventy process above.
+As of August 2024, the Ant/XSLT process for building informative documentation has been removed, as there are now features taking advantage of Eleventy that are no longer backwards-compatible.
 
-#### Installing
-There are two methods of installing the appropriate software:
+## Online Previews of Informative Docs
 
-##### 1. Raw install
-
-Firsly install Java.
- 
-Then [install Apache Ant](http://ant.apache.org/) and make sure it works.  [Help page for MacOS](https://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x)
-
-E.g. typing at the command-line: 
-`# ant -version`
-Should show version info.
-
-##### 2. Homebrew (Mac OS specific)
-
-1. [Install homebrew](https://formulae.brew.sh/)
-2. [Install OpenJDK](https://formulae.brew.sh/formula/openjdk)
-3. [Install ant](https://formulae.brew.sh/formula/ant)
-
-#### Building the documents
-
-From the base WCAG directory (the one containing build.xml) type "ant -projecthelp" to get a list of commands you can run. E.g., `ant understanding` generates the Understanding, and `ant techniques` generates the Techniques. It will generate them into the "output" directory, plus some intermediate files a few other places.
- 
-You can type `ant clean` to remove stray build files. It will overwrite a couple files from the repository; normally you shouldn't commit, instead type `git reset --hard` after `ant clean`. 
- 
-That should cover most of what you might need to do with the generator.
-
-## Creating previews of Informative Docs
-If you have a PR for understanding or technique document, the best way to create a preview is:
-
-1. Copy the branch name from the PR.
-
-2. Go the main [code page](https://github.com/w3c/wcag), and use the branch name to filter to the branch you need.
-<img width="438" alt="Screenshot from the code page showing the drop-down under the branch selector." src="https://github.com/w3c/wcag/assets/216630/1ca4c22f-225b-4be0-9425-9657d23e8c50">
-
-3. Navigated through the code files to find the correct file. E.g. Understanding > 2.2 > dragging-movements.html
-
-4. Copy the URL of that page.
-
-5. Go to https://raw.githack.com/ and put the URL into the top box.
-
-6. Copy the URL from the "Use this URL for development" box.
-
-7. Use that URL for the preview.
+Pull requests now include automatic Netlify previews. As there is no top-level index page, you will need to append `/techniques/` or `/understanding/` to the deploy preview URL.
