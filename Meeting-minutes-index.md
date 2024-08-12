@@ -4,12 +4,13 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### August
 
+- [2024-08-09](./2024%E2%80%9008%E2%80%9002) draft
 - [2024-08-02](./2024%E2%80%9008%E2%80%9002) draft
 
 ### July
 
 - [2024-07-26](./2024%E2%80%9007%E2%80%9026) still in draft
-- [2024-07-12](./2024%E2%80%9012%E2%80%9012) needs correction
+- [2024-07-12](./2024%E2%80%9007%E2%80%9012)
 - [2024-07-05](https://lists.w3.org/Archives/Public/public-wcag2-issues/2024Jul/0002.html)
 
 ### June
