@@ -4,6 +4,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### August
 
+- [2024-08-23](https://github.com/w3c/wcag/wiki/2024%E2%80%9008%E2%80%9023) draft
 - [2024-08-09](./2024%E2%80%9008%E2%80%9002) draft
 - [2024-08-02](./2024%E2%80%9008%E2%80%9002) draft
 
