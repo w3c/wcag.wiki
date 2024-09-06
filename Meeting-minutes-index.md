@@ -2,7 +2,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2024
 
-### August
+### September
 
 - [2024-09-06](./2024%E2%80%9009%E2%80%9006) draft
 
