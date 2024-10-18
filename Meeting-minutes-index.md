@@ -4,8 +4,9 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### October
 
+- [2024-10-18](./2024%E2%80%9010%E2%80%9018)
+- 2024-10-11 -- no meeting
 - [2024-10-04](./2024%E2%80%9010%E2%80%9004)
-
 
 ### September
 
