@@ -20,7 +20,7 @@ As a very brief overview:
 
 ## Facilitators manage incoming issues and the board:
 
-1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage [which we need to define, including potentially moving some issues to discussions], add labels or comments as appropriate.
+1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See Issue triage for a breakdown.
 2. Monitor stale items on the board and encourage the progression of issues.
 3. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., "Closes #issueNumber") the PR should be add to the Project, and the Issue should be removed. If the PR does not close the issue, both the PR and Issue remain on the Project board.
 4. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below
@@ -165,24 +165,41 @@ None this cycle.
 ### Completed changes
 A table showing [all merged changes by date](https://github.com/orgs/w3c/projects/56/views/7)
 
-# Closing issues directly
+# Gihub issue triage
+An action that can be carried out by any member of the TF is triaging new or existing [issues on github](https://github.com/w3c/wcag/issues).
+This entails:
+1. adding the issue to the project
+1. deciding if an issue can be closed directly
+1. deciding if the issue requires task force attention, and if so adding appropriate labels
+1. adding an initial, potentially generic response
 
-There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved.  In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue.  So the first step is always:
+## Adding the issue to the project
+In all cases, our process is to assign the issue to the project, to capture the fact a TF member acted on the issue.  So the first step is always:
 
 1. Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected). That will put it in the project as "No status".
 
 <img width="337" alt="image" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
 
-## Issue appears resolved
+## Closing issues directly
 
-Some issues may have been effectively resolved but not closed.
+There are a number of situations where it may be determined that an issue does not require changes to any documents in order to be resolved.  
 
-### Issue contains "Official Working Group response" (not "draft")
+### Issue is not an issue
+
+Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
+
+<img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
+
+### Issue appears resolved (skip if new issue)
+
+Some older issues may have been effectively resolved but not closed.
+
+#### Issue contains "Official Working Group response" (not "draft")
 
 1. Ensure it is labelled with "Response only", where appropriate.
 1. Choose the "Close" button (the default option is Completed)
 
-### Issue appears to be addressed
+#### Issue appears to be addressed
 
 * If an issue has a related PR that has been merged (i.e., the PR is cited in the issue)
   1. Validate that the PR addresses the issue (and not just part of it)
@@ -193,7 +210,7 @@ Some issues may have been effectively resolved but not closed.
   1. Write a comment such as "This issue is resolved (no longer exists) in WCAG 2.2"
   1. Click 'Close'
 
-## Unclear if resolved
+### Unclear if resolved (skip if new issue)
 
 Sometimes it's unclear if the informal responses of participants have fully resolved the issue, either from lack of response by opener/owner, or by the passage of time.
 If in doubt, we recommend closing with an option for the user to reopen. But if on balance you consider the issue may be unresolved, give the owner a chance to respond.
@@ -202,18 +219,19 @@ If in doubt, we recommend closing with an option for the user to reopen. But if 
     1. "@[owner], is this still an issue? Please provide any update, or close if it is no longer an issue."
     1. Set label as "Inactive, close soon"
 
-## Issue is not an issue
-
-Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
-
-<img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
-
-## Issue is dupe, stale or will not be acted on
+### Issue is dupe, stale or will not be acted on
 
 If an issue is a duplicate of another issue, is old and seems to have no point (stale), or will otherwise not be acted on:
 1. Write a short comment (e.g., "Duplicate of #")
 2. Choose 'Close as not planned', as in prior case.
 
-## Issue thread is very stale
+### Issue thread is very stale
 
 Issues that have not had any active conversation may be closed directly.  Anyone in the issues thread is welcome to reopen or create a new issue.
+
+## Deciding if task force attention required
+In most situations, the issue will need a response.
+
+1. Categorize the issue with labels, using the following:
+  1. If it is specific to a success criterion, add that SC's label
+[ to be continued, mg]
