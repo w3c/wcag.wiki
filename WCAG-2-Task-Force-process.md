@@ -251,6 +251,8 @@ In most situations, the issue will need action by the task force.
    1. A label can be added for the kind of content (Understanding, Techniques)
 
 At this stage, it is better not to label for the nature of the change (i.e., bug fix, editorial, substantive). This label tends to get added after it has been drafted.
+![image](https://github.com/user-attachments/assets/152be2a8-4d55-47c5-9d7f-16fb9aeefa8d)
+
 
 ## Adding an initial, potentially generic response
 
