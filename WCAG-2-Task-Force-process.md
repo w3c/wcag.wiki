@@ -1,3 +1,12 @@
+Contents:
+* [Overview](#Overview)
+* [Weekly tasks](#Weeklytasks)
+* [Project board](#Projectboard)
+* [Approval process for changes](#Approvalprocessforchanges)
+* [Gihub issue triage](#Gihubissuetriage)
+
+***
+
 Predominantly informative WCAG 2.x content is worked on by The "WCAG 2" Task Force within the Accessibility Guidelines Working group.
 
 Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimize the process for efficient and transparent working. 
@@ -61,7 +70,7 @@ As a very brief overview:
 * Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org)
 * Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move Ready for approval items to **Sent for WG approval**.
 
-# Project board columns
+# Project board
 
 The project board uses the following columns for managing the status of issues/PRs:
 * **To do**: Items picked by the facilitators to prioritize items from the backlog.
@@ -75,7 +84,7 @@ The project board uses the following columns for managing the status of issues/P
 
 Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
-# Approval process for changes:
+# Approval process for changes
 
 * Send a summary email every 2 weeks (generally on a monday). See [Email template](#email-template) 
   * To the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
