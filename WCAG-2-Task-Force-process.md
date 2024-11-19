@@ -244,8 +244,21 @@ If an issue is a duplicate of another issue, is old and seems to have no point (
 Issues that have not had any active conversation may be closed directly.  Anyone in the issues thread is welcome to reopen or create a new issue.
 
 ## Deciding if task force attention required
-In most situations, the issue will need a response.
+In most situations, the issue will need action by the task force.
 
 1. Categorize the issue with labels, using the following:
-  1. If it is specific to a success criterion, add that SC's label
-[ to be continued, mg]
+   1. If it is specific to a success criterion, add that SC's label
+   1. A label can be added for the kind of content (Understanding, Techniques)
+
+At this stage, it is better not to label for the nature of the change (i.e., bug fix, editorial, substantive). This label tends to get added after it has been drafted.
+
+## Adding an initial, potentially generic response
+
+Adding the labels to an issue provides some indication to the issue opener that the issue has been seen. It may also be useful to add a generic response, such as:
+"Thank you for opening the issue. It has been added to the WCAG 2 TF project, for consideration."
+
+If you do not feel the issue is clear enough, feel free to request clarity from the issue opener.
+
+If the issue seems timely and in your opinion needs action by the working group, you can immediately move it from "No status" to "To do".
+If you are interested in the issue, you can also assign yourself.
+
