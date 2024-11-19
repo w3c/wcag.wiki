@@ -180,7 +180,7 @@ None this cycle.
 A table showing [all merged changes by date](https://github.com/orgs/w3c/projects/56/views/7)
 
 # Gihub issue triage
-An action that can be carried out by any member of the TF is triaging new or existing [issues on github](https://github.com/w3c/wcag/issues).
+Any member of the TF can triage new or existing [issues on github](https://github.com/w3c/wcag/issues).
 This entails:
 1. adding the issue to the project
 1. deciding if an issue can be closed directly
