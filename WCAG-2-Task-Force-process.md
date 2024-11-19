@@ -1,8 +1,13 @@
 Contents:
 * [Overview](#Overview)
 * [Weekly tasks](#Weekly-tasks)
+  * [Meetings](#Meetings)
+    * [Standing Agenda](#Standing-Agenda)
 * [Project board](#Project-board)
 * [Approval process for changes](#Approval-process-for-changes)
+  * [Levels of issue/change]
+  * [Errata changes]
+  * [Email template]
 * [Gihub issue triage](#Gihub-issue-triage)
 
 ***
