@@ -1,9 +1,9 @@
 Contents:
 * [Overview](#Overview)
-* [Weekly tasks](#Weeklytasks)
-* [Project board](#Projectboard)
-* [Approval process for changes](#Approvalprocessforchanges)
-* [Gihub issue triage](#Gihubissuetriage)
+* [Weekly tasks](#Weekly-tasks)
+* [Project board](#Project-board)
+* [Approval process for changes](#Approval-process-for-changes)
+* [Gihub issue triage](#Gihub-issue-triage)
 
 ***
 
