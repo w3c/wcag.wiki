@@ -162,7 +162,7 @@ Based on feedback, those changes will be merged or brought back for another revi
 
 For proposed draft responses to issues, give a thumbs up or comment.
 If you spot a problem with an implemented bug fix, open a new issue.
-### Proposed errata changes (changes that do not meaningfully alter informative language in a normative document)
+### Proposed editorial errata changes (changes that do not meaningfully alter informative language in a normative document)
 None this cycle.
 ### Proposed substantive changes (changes that meaningfully add or alter existing non-normative guidance)
 None this cycle.
