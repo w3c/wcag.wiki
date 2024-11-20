@@ -155,13 +155,15 @@ In addition to the non-normative changes in the sections below, the Task Force h
 
 ### How to provide feedback on the following changes
 For proposed substantive or editorial changes:
-1. Give a thumbs up on the pull request description to agree. We are looking for >4 +1 votes (activating the 👍 emoji) for substantive changes
+1. Give a thumbs up on the pull request description to agree. We are looking for >4 +1 votes (activating the 👍 emoji) for substantive or errata changes
 2. Or provide feedback in the Conversation to request changes
 
 Based on feedback, those changes will be merged or brought back for another review.
 
 For proposed draft responses to issues, give a thumbs up or comment.
-If you spot a problem with an implemented bug fix, open a new issue. 
+If you spot a problem with an implemented bug fix, open a new issue.
+### Proposed errata changes (changes that do not meaningfully alter informative language in a normative document)
+None this cycle.
 ### Proposed substantive changes (changes that meaningfully add or alter existing non-normative guidance)
 None this cycle.
 ### Proposed editorial changes (small improvements to language intended to clarify existing guidance)
