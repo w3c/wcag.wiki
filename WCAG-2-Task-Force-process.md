@@ -194,7 +194,7 @@ In all cases, our process is to assign the issue to the project, to capture the 
 
 1. Click on the Project gear icon and select "WCAG 2x" (assuming it is not already selected). That will put it in the project as "No status".
 
-<img width="337" alt="image" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
+<img width="337" alt="Screenshot of the Projects field in the sidebar of a GitHub issue page, showing the WCAG 2.x project in the list" src="https://github.com/w3c/wcag/assets/14298245/00ab17f3-5628-4f0e-915a-963e2e18ba13">
 
 ## Closing issues directly
 
@@ -204,7 +204,7 @@ There are a number of situations where it may be determined that an issue does n
 
 Some issues are obviously opened by accident, or contain nothing that needs to be acted on. For anything of this nature, choose the dropdown beside the "Close" button and choose "Close as not planned".
 
-<img width="308" alt="image" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
+<img width="308" alt="Screenshot of the Close issue button near the bottom of a GitHub issue page, with the adjoining arrow expanded to show the menu items Close as completed and Close as not planned" src="https://github.com/w3c/wcag/assets/14298245/a7a18321-e8ca-46a2-95dd-49f5b403287b">
 
 ### Issue appears resolved (skip if new issue)
 
@@ -254,7 +254,7 @@ In most situations, the issue will need action by the task force.
 
 At this stage, it is better not to label for the nature of the change (i.e., bug fix, editorial, substantive). This label tends to get added after it has been drafted.
 
-![image](https://github.com/user-attachments/assets/152be2a8-4d55-47c5-9d7f-16fb9aeefa8d)
+![Screenshot of labels field in the sidebar of a GitHub issue page. Labels pertaining to WCAG success criteria are visible in the list below the textbox.](https://github.com/user-attachments/assets/152be2a8-4d55-47c5-9d7f-16fb9aeefa8d)
 
 
 ## Adding an initial, potentially generic response
