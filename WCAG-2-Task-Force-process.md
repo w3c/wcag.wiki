@@ -8,7 +8,7 @@ Contents:
   * [Levels of issue/change](#Levels-of-issue/change)
   * [Errata changes](#Errata-changes)
   * [Email template](#Email-template)
-* [Gihub issue triage](#Gihub-issue-triage)
+* [GitHub issue triage](#GitHub-issue-triage)
 
 ***
 
@@ -181,7 +181,7 @@ None this cycle.
 ### Completed changes
 A table showing [all merged changes by date](https://github.com/orgs/w3c/projects/56/views/7)
 
-# Gihub issue triage
+# GitHub issue triage
 Any member of the TF can triage new or existing [issues on github](https://github.com/w3c/wcag/issues).
 This entails:
 1. adding the issue to the project
