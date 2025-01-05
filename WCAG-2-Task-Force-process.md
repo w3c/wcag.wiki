@@ -5,7 +5,7 @@ Contents:
     * [Standing Agenda](#Standing-Agenda)
 * [Project board](#Project-board)
 * [Approval process for changes](#Approval-process-for-changes)
-  * [Levels of issue/change](#Levels-of-issue/change)
+  * [Levels of issue/change](#levels-of-issuechange)
   * [Errata changes](#Errata-changes)
   * [Email template](#Email-template)
 * [GitHub issue triage](#GitHub-issue-triage)
