@@ -68,7 +68,7 @@ As a very brief overview:
 1. Review ‘To do’.
 1. Time permitting, items of interest to participants, including open discussions.
 
-[Meeting information](https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b25c-6285873846ce/20240119T110000/)
+[Meeting information](https://www.w3.org/groups/tf/wcag2x-backlog/calendar/)
 
 ## Post TF meeting:
 
@@ -175,7 +175,7 @@ None this cycle.
 ### Implemented bug fixes (trivial editorial corrections such as typos and broken links)
 None this cycle.
 ### How to participate in future task force work
-- Attend [Friday call](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/)
+- Attend [Friday call](https://www.w3.org/groups/tf/wcag2x-backlog/calendar/)
 - Participate asynchronously in [github discussions](https://github.com/w3c/wcag/discussions)
 - Self-assign issues on the [project board](https://github.com/orgs/w3c/projects/56/views/1)
 - Subscribe to Listserv:  [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org) 
