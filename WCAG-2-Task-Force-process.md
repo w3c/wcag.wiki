@@ -3,28 +3,28 @@ Contents:
 - [Weekly tasks](#Weekly-tasks)
   * [Meetings](#Meetings)
     - [Standing Agenda](#Standing-Agenda)
-- [Project Board](#Project-board)
+- [Project board](#Project-board)
 - [Approval process for changes](#Approval-process-for-changes)
   * [Levels/labels of issue/change](#levelslabels-of-issuechange)
   * [Errata changes](#Errata-changes)
   * [Email template](#Email-template)
-- [GitHub Issue triage](#GitHub-issue-triage)
+- [GitHub issue triage](#GitHub-issue-triage)
 
 # Overview
 
-Predominantly informative WCAG 2.x content is worked on by The “WCAG2 Issues” Task Force (TF) within the Accessibility Guidelines Working Group (AG WG).
+Predominantly informative WCAG 2.x content is worked on by The WCAG 2.x Backlog Task Force (TF) within the Accessibility Guidelines (AG) Working Group (WG).
 
 Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimize the process for efficient and transparent working. 
 
-Most of the work gets done on GitHub; if there is an impasse, or decisions needed by AG, it will be escalated to an WG meeting.
+Most of the work gets done on GitHub; if there is an impasse, or decisions needed by AG, it will be escalated to a WG meeting.
 
 ![Process overview diagram, explained below.](https://github.com/w3c/wcag/assets/216630/4e36093d-82d0-4b18-bb70-400cac6d908e)
 
 As a very brief overview:
 - Issues or Pull Requests (PRs) are raised.
-- Someone takes on Issue/PR as an assignment.
+- Someone takes on issue/PR as an assignment.
 - When drafted, the Task Force reviews it.
-- When agreed by TF, the AG WG review it.
+- When agreed by TF, the AG review it.
 - If either stage is not approved, it goes back to drafting.
 - If approved by both, it is merged or closed.
 
@@ -32,7 +32,7 @@ As a very brief overview:
 
 ## Facilitators manage incoming issues and the board
 
-1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate.  See Issue triage for a breakdown.
+1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See Issue triage for a breakdown.
 1. Monitor stale items on the board and encourage the progression of issues.
 1. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., “Closes #issueNumber”) the PR should be add to the Project, and the Issue should be removed.  If the PR does not close the issue, both the PR and Issue remain on the Project board.
 1. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below.
@@ -73,9 +73,9 @@ As a very brief overview:
 1. Scribe distribute notes from meeting to TF list: [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org).
 1.  Biweekly on Mondays, compile and distribute **Ready for approval** items and **Fully reviewed** Bug fixes for AG information (see Approval process for change, below); move “Ready for approval” items to “Sent for WG approval”.
 
-# Project Board
+# Project board
 
-The Project Board (board) uses the following columns for managing the status of issues/PRs:
+The Project board (board) uses the following columns for managing the status of issues/PRs:
 - **To do:**  Items picked by the facilitators to prioritize items from the backlog.
 - **In progress:**  Items being actively worked-on, should already be assigned to someone.
 - **Drafted:**  Items ready for TF review (i.e. Issues and PRs ready to discussed on at a synchronous meeting).
@@ -88,21 +88,21 @@ The Project Board (board) uses the following columns for managing the status of 
    * Bug fixes agreed on by the TF.
 - **Done:**  Everything merged or completed.
 
-Generally Issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
+Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
 
 # Approval process for changes
 
-- Send a summary email every two weeks (generally on a Monday).  See [email template](#email-template).
+- Send a summary email every two weeks (generally on a Monday).  See [Email template](#email-template).
   * Email the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
   * Any follow-up discussion should be on the TF list only.
   * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
 - Each change is categorized into one of the four “Levels of issue/change” below.
-- The ‘bug fixes’ category will be merged already, but (for transpareny) the email would list the PRs of these.
-- AG has two weeks to comment on the PR or Issue.
+- The ‘bug fixes’ category will be merged already, but (for transparceny) the email would list the PRs of these.
+- AG has two weeks to comment on the PR or issue.
 - We will aim to deal with as much as possible asynchronously.
 - The Friday meeting may be time-boxed to discuss initial feedback.  The TF may make updates to improve the chance of approval.
 - Issues/PRs which have had at least four people give a thumbs-up or review (either through the GitHub assign/review process or discussed on a Task Force call), and for which no concrete objections remain, will be considered to have consensus.
-- Anything which cannot be resolved (get consensus) in the GitHub thread will be placed on the _For discussion_ column and addressed in a TF meeting.
+- Anything which cannot be resolved (get consensus) in the GitHub thread will be placed on the **For discussion** column and addressed in a TF meeting.
 - Any proposed normative change will be tagged as both Normative and Erratum Raised and brought to an AG meeting.
 
 ## Levels/labels of issue/change
@@ -117,7 +117,7 @@ Generally Issues/PRs go from left to right, but may go back one or more steps if
 
 - **Bug fix:**  Trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc., will be reported in the PR, but the work will be done as the errors are found.
 
-- **Response-Only:**  Draft comment on issue that does not result in a change to non-normative content or interpretation.  The established process for this is that the words **Draft working group response** appear in bold at the top of the comment that contains the proposed response.  Typically the response is not in the first person, but is written as if coming from the working group.  The item is given a label of ‘Response-Only’.
+- **Response-Only:**  Draft comment on issue that does not result in a change to non-normative content or interpretation.  The established process for this is that the words **Draft Working Group Response** appear in bold at the top of the comment that contains the proposed response.  Typically the response is not in the first person, but is written as if coming from the working group.  The item is given a label of ‘Response-Only’.
 
 ## Errata changes
 
@@ -154,7 +154,7 @@ Subject:  REVIEW - WCAG 2 proposed changes (due by [DATE])
 
 The following email outlines the updates proposed and implemented by the WCAG 2 Task Force.  It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
 
-**Proposed normative change**
+**Proposed normative change
 
 In addition to the non-normative changes in the sections below, the Task Force has identified a normative change for the Working Group.  This is listed here to initiate a normative review process.  It will be added to an upcoming call, and if the attending working group members are in general agreement, it will go through a CFC process.
 
@@ -269,9 +269,9 @@ Issues that have not had any active conversation may be closed directly.  Anyone
 
 ## 3. Deciding if task force attention is needed
 
-In most situations, the issue will need action by the task force.
+In most situations, the issue will need action by the Task Force.
 
-1. Categorize the Issue with labels, using the following:
+1. Categorize the issue with labels, using the following:
   1. If it is specific to a success criterion, add that SC’s label.
   1. Add labels for the kind of content (e.g., “Understanding”, “Techniques”).
     - At this stage, it is better _not_ to label for the nature of the change (e.g., ‘bug fix’, ‘editorial’, ’substantive’), since these label tends to get added after something has been drafted.
