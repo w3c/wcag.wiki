@@ -98,14 +98,14 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
   * Email the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
   * Any follow-up discussion should be on the TF list only.
   * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
-- Each change is categorized into one of the four “Levels of issue/change” below.
-- The ‘bug fixes’ category will be merged already, but (for transparceny) the email would list the PRs of these.
+- Each change is categorized into one of the five “Levels of issue/change” below.
+- The non-normative ‘bug fixes’ category will be merged already, but (for transparency) the email would list the PRs of these.
 - AG has two weeks to comment on the PR or issue.
 - We will aim to deal with as much as possible asynchronously.
 - The Friday meeting may be time-boxed to discuss initial feedback.  The TF may make updates to improve the chance of approval.
 - Issues/PRs which have had at least four people give a thumbs-up or review (either through the GitHub assign/review process or discussed on a Task Force call), and for which no concrete objections remain, will be considered to have consensus.
 - Anything which cannot be resolved (get consensus) in the GitHub thread will be placed on the **For discussion** column and addressed in a TF meeting.
-- Any proposed normative change will be tagged as both Normative and Erratum Raised and brought to an AG meeting.
+- Any proposed changes to the specification will be tagged as ErratumRaised.
 
 ## Levels/labels of issue/change
 
