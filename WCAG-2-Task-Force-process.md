@@ -77,15 +77,17 @@ As a very brief overview:
 
 The Project board (board) uses the following columns for managing the status of issues/PRs:
 - **To do:**  Items picked by the facilitators to prioritize items from the backlog.
-- **In progress:**  Items being actively worked-on, should already be assigned to someone.
-- **Drafted:**  Items ready for TF review (i.e. Issues and PRs ready to discussed on at a synchronous meeting).
+- **In progress:**  Items being worked-on; should already be assigned to someone.
+- **Drafted:**  Items ready for TF review (i.e. Issues and PRs ready to discussed at a synchronous meeting).
 - **Ready for approval:**  Items queued for AG approval.
 - **Sent for WG approval:**  Items added to the email to the working group for approval.
    * Items stay in this column for two weeks, and are moved during the two week window or when finished.
-- **For discussion:**  TF reviewed items that did not reach consensus (and therefore were not merged), to be raised at a synchronous meeting.
+- **For discussion:**  TF reviewed items that did not reach consensus (and therefore were not merged), to be discussed at a synchronous meeting.
 - **Fully reviewed:**  Items ready to be merged (or, the in case of _Response Only_, to be modified to “Official Working Groups Response”).  These items will be listed in bi-weekly mail out, and then moved to Done.  This includes:
    * Issues/PRs reviewed by the AG.
    * Bug fixes agreed on by the TF.
+- **Errata for annual refresh:** Class 1 and 2 w3c changes, or class 3 changes which the WG supports for corrections (typically published on an annual basis).
+- **Future version updates:** Substantive normative errata that will accumulate until the the WG releases a new WCAG 2 version
 - **Done:**  Everything merged or completed.
 
 Generally issues/PRs go from left to right, but may go back one or more steps if they need adjustment.
