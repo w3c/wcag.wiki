@@ -35,6 +35,7 @@ As a very brief overview:
 1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See Issue triage for a breakdown.
 1. Monitor stale items on the board and encourage the progression of issues.
 1. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., “Closes #issueNumber”) the PR should be add to the Project, and the Issue should be removed.  If the PR does not close the issue, both the PR and Issue remain on the Project board.
+1. For new techniques, ensure the filenames do not include a suffix and number. For instance, if someone creates aria26.html about using aria to do X, rename it to something like using-aria-to-do-X.html.
 1. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below.
 1. Handle the merging of WG-approved PRs, and the recording of errata.
 1. Periodically review GitHub Issues labelled with certain criteria (e.g., “Inactive, close soon”).  Issues that do have not been replied in over a year may be closed _without_ adding labels.
