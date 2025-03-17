@@ -89,3 +89,6 @@ This relates to sub-optimal definition for web page and that alternative terms (
 ## Image formats
 
 We should use SVGs wherever possible in WCAG 3. This will improve the quality of the images and make updating them easier, as SVGs can be opened by numerous different editing applications. Where it's not possible to use SVGs, for example: an annotated screen grab of some UI, it would be good to require keeping the layered, editable, image somewhere. Admittedly, editing those would be harder depending on the availability of the original editing application.
+
+## Consistent identification
+As per some of the points raised in https://github.com/w3c/wcag/issues/4264, the consistent identification of functions on a single page (not just a group of pages) should be covered. Further, the same label/name should not be used for two different functions.
