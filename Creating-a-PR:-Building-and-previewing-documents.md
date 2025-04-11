@@ -19,11 +19,11 @@ As of August 2024, the Ant/XSLT process for building informative documentation h
 
 ## Online Previews of Informative Docs
 
-Pull requests now include automatic Netlify previews. There is now a top-level index page!  You will need to navigate through `/techniques/` or `/understanding/` as appropriate.
+Pull requests now include automatic Netlify previews with a top-level index page!  You will need to navigate through `/techniques/` or `/understanding/` as appropriate.
 
 ### GitHack Preview
 
-If you have an html file in branch that displays as code (and the automatic Netlify preview is not available), one can use https://raw.githack.com to present a rendered version.  You will need the branch, path, and filename.  The URL you paste into GitHcak will something look like `https://github.com/w3c/wcag/blob/MyCoolBranch/techniques/general/G123.html` and you will end up with something like `https://raw.githack.com/w3c/wcag/MyCoolBranch/techniques/general/G123.html`
+If you have an html file in branch that displays as code (and the automatic Netlify preview is not available), one can use https://raw.githack.com to present a (partially) rendered version.  You will need the branch, path, and filename.  The URL you paste into GitHack will something look like `https://github.com/w3c/wcag/blob/MyCoolBranch/techniques/general/G123.html` and the resultant URL will be something like `https://raw.githack.com/w3c/wcag/MyCoolBranch/techniques/general/G123.html`
 
 <!DOCTYPE html>
 
