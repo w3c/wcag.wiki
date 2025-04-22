@@ -9,7 +9,7 @@ Contents:
   * [Errata changes](#Errata-changes)
   * [Email template](#Email-template)
 - [GitHub issue triage](#GitHub-issue-triage)
-- [Post-WG review](#Post-WG-review-actions
+- [Post-WG review](#Post-WG-review-actions)
 
 # Overview
 
