@@ -37,7 +37,7 @@ As a very brief overview:
 1. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., “Closes #issueNumber”) the PR should be add to the Project, and the Issue should be removed.  If the PR does not close the issue, both the PR and Issue remain on the Project board.
 1. For new techniques, ensure the filenames do not include a suffix and number. For instance, if someone creates aria26.html about using aria to do X, rename it to something like using-aria-to-do-X.html.
 1. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below.
-1. Handle the merging of WG-approved PRs, and the recording of errata.
+1. Handle the merging of WG-approved PRs, and the recording of errata (see Post WG-review actions).
 1. Periodically review GitHub Issues labelled with certain criteria (e.g., “Inactive, close soon”).  Issues that do have not been replied in over a year may be closed _without_ adding labels.
 1. Check that issues closed on the repo are properly captured in the project, where effort of TF members was involved (e.g., search for “is:issue is:closed no:project”, and where no PR is in milestone column).
 
@@ -293,3 +293,6 @@ If you do not feel the issue is clear enough, feel free to request clarity from 
 If the issue seems timely and in your opinion needs action by the working group, you may immediately change ‘No status’ to ‘To do’, under ‘Projects’ (in the issue listing, below ‘WCAG 2.x’) by using the Board.
 
 If you are interested in the issue, you can also assign it yourself.
+
+# Post WG-review actions
+This section will cover assessing results, merging and other actions that follow on the conclusion of a WG review process
