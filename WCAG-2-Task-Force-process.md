@@ -33,7 +33,7 @@ As a very brief overview:
 
 ## Facilitators manage incoming issues and the board
 
-1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See Issue triage for a breakdown.
+1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See [Issue triage](#github-issue-triage) for a breakdown.
 1. Monitor stale items on the board and encourage the progression of issues.
 1. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., “Closes #issueNumber”) the PR should be add to the Project, and the Issue should be removed.  If the PR does not close the issue, both the PR and Issue remain on the Project board.
 1. For new techniques, ensure the filenames do not include a suffix and number. For instance, if someone creates aria26.html about using aria to do X, rename it to something like using-aria-to-do-X.html.
@@ -214,7 +214,7 @@ Any member of the TF can triage new or existing [Issues on GitHub](https://githu
 This entails one or more of the following:
 1. Adding an issue to the project.
 1. Deciding if an issue can be closed directly.
-1. Adding appropriate labels to issues which warrant task force attention.
+1. Deciding if task force attention is needed.
 1. Adding an initial (maybe generic) response.
 
 ## 1. Adding an issue to the project
