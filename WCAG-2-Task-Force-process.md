@@ -296,4 +296,10 @@ If the issue seems timely and in your opinion needs action by the working group,
 If you are interested in the issue, you can also assign it yourself.
 
 # Post WG-review actions
-This section will cover assessing results, merging and other actions that follow on the conclusion of a WG review process
+Once the review period for the WG has elapsed, the following occurs:
+1. Review all issues and PRs in the Sent for WG Approval column a final time, looking for comments or missed problems. Either resolve or move to For Discussion for additional consideration
+1. Confirm if any are errata, which do not get merged yet, and move those to the appropriate column.
+1. For any new techniques, confirm the appropriate number and adjust both the technique name and the pointer from Understanding documents.
+1. Merge each supported PR and delete the branch.
+1. Edit any Reponse Only issues to make them "Official" instead of "Draft", and close issue, where appropriate.
+1. 
