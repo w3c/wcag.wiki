@@ -14,6 +14,9 @@ There are a number of situations where the author cannot control behaviour. The 
 
 Another potential exception could be around the appearance of placeholder text, and how it relates to Contrast (Minimum). The user agent controls the placeholders default appearance, but the author can override the style of the placeholder text (via ::placeholder in CSS), so it is worth discussing whether they are responsible for its appearance. The author can also decide whether to use placeholder text in many situations (although it can be harder than one might expect to prevent any placeholder text from appearing, down to having to designate an empty space " " as the placeholder text), so in this situation, a discussion can take place about the limitations of a user agent exception, but it would still be worthwhile considering the limits of author responsibility.
 
+## Essential versus practical exceptions
+Since this document is becoming a little unwieldy, I have moved consideration for this concept to a [new discussion](https://github.com/w3c/wcag/discussions/4369) and tagged it as WCAG.Next. It's my intent to do something similar with most topics in this parking lot, but retain the parking lot as a central repo.
+
 # Documentation
 
 ## Keyboard documentation
