@@ -95,3 +95,7 @@ We should use SVGs wherever possible in WCAG 3. This will improve the quality of
 
 ## Consistent identification
 As per some of the points raised in https://github.com/w3c/wcag/issues/4264, the consistent identification of functions on a single page (not just a group of pages) should be covered. Further, the same label/name should not be used for two different functions.
+
+# Removed content to reconsider
+
+- Visible controls (removed in [#2353](https://github.com/w3c/wcag/pull/2353))
