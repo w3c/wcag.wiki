@@ -36,6 +36,6 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 
 <dl>
 <dt>web</dt>
-<dd>lowercase <em>except</em> if proper noun meaning World Wide Web</dd>
+<dd>lowercase when used by itself, including as an adjective (such as "web accessibility", "web page", "web application") and a noun ("making the web accessible"). See </dd>
 <dd>website, but web page</dd>
 </dl>
