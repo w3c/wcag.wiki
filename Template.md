@@ -13,8 +13,9 @@ Regrets:
 ## For Discussion
 
 - [list issues discussed; add updates in the issue comment]
-The following will provide a summary of issues/PRs updated today, which should be close to generating that for you (as long as you are disciplined in putting in a comment on every issue touched on)
-https://github.com/w3c/wcag/issues?q=is%3Apr%20updated%3A%40today%20OR%20is%3Aissue%20is%3Aissue%20updated%3A%40today
+
+[This will [provide a summary of issues/PRs updated today](https://github.com/w3c/wcag/issues?q=is%3Apr%20updated%3A%40today%20OR%20is%3Aissue%20is%3Aissue%20updated%3A%40today), which should be close to generating that for you, as long as you are disciplined in putting in a comment on every issue touched on]
+
 
 ## Drafted
 
