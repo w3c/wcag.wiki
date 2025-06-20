@@ -10,7 +10,7 @@ Regrets:
 
 - Maybe note anything from W3C listserv of particular relevance.
 - Link to [agenda email](https://lists.w3.org/Archives/Public/public-wcag2-issues/latest) and paraphrase.
-- See our [standing agenda](./wcag-2-fask-force-process#standing-agenda).
+- See our [standing agenda](./WCAG-2-Task-Force-process#standing-agenda).
 
 ## For Discussion
 
