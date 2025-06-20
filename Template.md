@@ -8,7 +8,7 @@ Regrets:
 
 ## Agenda and Announcements
 
-- Maybe note anything from W3C listserv of particular relevance.
+- Maybe note anything from W3C [AGWG listserv]() of particular relevance.
 - Link to [agenda email](https://lists.w3.org/Archives/Public/public-wcag2-issues/latest) and paraphrase.
 - See our [standing agenda](./WCAG-2-Task-Force-process#standing-agenda).
 
