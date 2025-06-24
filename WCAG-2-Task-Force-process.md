@@ -156,7 +156,7 @@ Any form of correction for the normative document will be listed in its appropri
 
 ## Email template
 
-Subject:  REVIEW - WCAG 2 proposed changes (due by [DATE])
+Subject:  WCAG 2 proposed changes (review due by [DATE])
 
 The following email outlines the updates proposed and implemented by the WCAG 2 Task Force.  It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
 
