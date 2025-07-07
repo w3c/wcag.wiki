@@ -1,7 +1,13 @@
-Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.  See [process](./WCAG-2-Task-Force-process) for more information.  Currently we [meet Fridays via Zoom 11:00 Eastern](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/) (login required).
+Meeting minutes are linked from here.  Although everything is in [GitHub](../issues), we’ll keep a track of what was discussed/agreed and actions on a per-week basis as well.  Notes will be sent to the [wcag2-issues](https://lists.w3.org/Archives/Public/public-wcag2-issues/) listserv.  See [process](WCAG-2-Task-Force-process) for more information.  Currently we [meet Fridays via Zoom 11:00 Eastern](https://www.w3.org/events/meetings/385f6830-c5cf-4d9d-b479-75192aaeec03/20231201T110000/) (login required).
+
+- [Template for minutes](Template)
 
 ## 2025
-- [Template](Template)
+
+### July
+
+- [2025-07-11](./2025%E2%80%9007%E2%80%9011) DRAFT
+- 2025-07-04 No call due to U.S. Holiday
 
 ### June
 
