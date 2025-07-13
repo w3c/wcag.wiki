@@ -6,8 +6,9 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### July
 
-- [2025-07-11](./2025%E2%80%9007%E2%80%9011) DRAFT
-- 2025-07-04 No call due to U.S. Holiday
+- [2025-07-18](./2025%E2%80%9007%E2%80%9018) DRAFT
+- [2025-07-11](./2025%E2%80%9007%E2%80%9011)
+- 2025-07-04 no call due to U.S. holiday
 
 ### June
 
