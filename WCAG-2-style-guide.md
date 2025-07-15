@@ -20,6 +20,11 @@ If there is a definition, simply enclose the definition term in anchor tags and 
 
 See https://github.com/w3c/wcag#definitions for more details.
 
+#### Outside references in Related resources
+Make link be same wording as the target title and add in the source in parentheses, where useful. For instance:
+
+[Web fonts (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts)
+
 ### Word usage
 
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific word usage is being begun here.
