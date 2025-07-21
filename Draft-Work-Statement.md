@@ -1,4 +1,9 @@
 # WCAG 2 Task Force Work Statement
+
+The official version is on the WAI site: [WCAG 2 TF Work Statement](https://www.w3.org/WAI/about/groups/task-forces/wcag2x-backlog/work-statement/). The below version will be kept for when we want to update it.
+
+<hr>
+
 The Web Content Accessibility Guidelines 2.x Task Force (WCAG 2 TF) is a task force of the [Accessibility Guidelines Working Group (AG WG)](https://www.w3.org/WAI/GL/). It assists this Working Group with the work identified below.
 
 ## Status
