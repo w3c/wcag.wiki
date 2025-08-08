@@ -6,7 +6,8 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### August
 
-- [2025-08-01](./2025%E2%80%9008%E2%80%9001) DRAFT
+- [[2025-08-08]] DRAFT
+- [2025-08-01](./2025%E2%80%9008%E2%80%9001)
 
 
 ### July
