@@ -121,7 +121,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 
 - **Editorial:**  Improvements to informative guidance that are not intended to alter interpretation.  Re-phrasing that clearly does not change meaning, but aims to improve readability or understanding of informative documents.  Examples include adding headings, adding or changing sentences, reordering sentences or paragraphs.  This includes previously proposed substantive or editorial changes approved by AG and for which only minor changes were needed to be resolved.
 
-- **Bug fix:**  For informative documents, trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc., will be reported in the review period, but the work will be done as the errors are okayed by the task force.
+- **Bug fix:**  For informative documents, trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, etc., will be reported in the review period, but the work will be done as the fixes are okayed by the task force.
 
 - **Response-Only:**  Draft comment on issue that does not result in a change to non-normative content or interpretation.  The established process for this is that the words **Draft Working Group Response** appear in bold at the top of the comment that contains the proposed response.  Typically the response is not in the first person, but is written as if coming from the working group.  The item is given a label of ‘Response-Only’.
 
