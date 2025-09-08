@@ -35,6 +35,9 @@ Make link be same wording as the target title and add in the source in parenthes
 
 [Web fonts (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts)
 
+#### Archived references in Related resources
+Any external links to the wayback machine or other preserved versions of pages should have "(archived page)" appended in addition to the source, e.g., "Web fonts (archived page)"
+
 ### Word usage
 
 Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of the W3C guide is sparse, WCAG-specific word usage is being begun here.
