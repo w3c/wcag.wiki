@@ -20,7 +20,7 @@ In figure captions and references, spell out the word _figure_, numbering illust
 
 #### Example
 
-Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA).
+Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA)
 
 
 ### References
