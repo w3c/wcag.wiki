@@ -4,6 +4,16 @@ For commonly used constructs not covered in the WAI guide, the following style a
 
 ## Style
 
+### Code
+
+#### Class is not necessary for inline code
+
+The only thing needed is `<code>` tags
+
+#### Class in not normally needed for code blocks
+
+
+
 ### Figures and illustrations
 
 In figure captions and references, spell out the word _figure_, numbering illustrations sequentially within the document. Separate the figure number from the captions only by a space, then capitaliz the first word of the caption. Captions are generally written as sentences with terminating punctuation. Do not use a period if the caption is only a sentence fragment.
