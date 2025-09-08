@@ -31,12 +31,12 @@ If there is a definition, simply enclose the definition term in anchor tags and 
 See https://github.com/w3c/wcag#definitions for more details.
 
 #### Outside references in Related resources
-Make link be same wording as the target title and add in the source in parentheses, where useful. For instance:
+The link should use the same wording as the target title and add in the source in parentheses, where useful. For instance:
 
 [Web fonts (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts)
 
 #### Archived references in Related resources
-Any external links to the wayback machine or other preserved versions of pages should have "(archived page)" appended in addition to the source, e.g., "Web fonts (MDN, archived page)"
+Any external links to the wayback machine or other preserved versions of pages should have "(archived page)" appended in addition to the source, where used, e.g., "Web fonts (MDN, archived page)"
 
 ### Word usage
 
