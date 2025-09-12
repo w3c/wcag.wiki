@@ -16,6 +16,8 @@ Use `<pre><code>...</code></pre>` to get syntax highlighting on code blocks.
 
 Highlight.js typically detects the language correctly by itself. If it doesn't, you can force it by adding e.g. `class="language-html"` or `class="language-javascript"` to the `code` tag.
 
+One pattern to look out for: auto-detection tends to misinterpret one-line HTML code blocks as CSS.
+
 To avoid applying syntax highlighting to a code block, use only `<pre>` (without `<code>` inside).
 
 ### Figures and illustrations
