@@ -10,15 +10,13 @@ For commonly used constructs not covered in the WAI guide, the following style a
 
 The only thing needed is `<code>` tags (with no attributes).
 
-#### Class in not typically needed for code blocks
+#### Class should be specified in code blocks
 
-Use `<pre><code>...</code></pre>` to get syntax highlighting on code blocks.
+Use `<pre><code class="language-...">...</code></pre>` to get syntax highlighting on code blocks.
 
-Highlight.js typically detects the language correctly by itself. If it doesn't, you can force it by adding e.g. `class="language-html"` or `class="language-javascript"` to the `code` tag.
+Include a language class (e.g. `language-html`, `language-css`, `language-javascript`) to err on the side of caution, as highlight.js sometimes changes auto-detection logic across versions.
 
-One pattern to look out for: auto-detection tends to misinterpret one-line HTML code blocks as CSS.
-
-To avoid applying syntax highlighting to a code block, use only `<pre>` (without `<code>` inside).
+To avoid applying syntax highlighting to a code block, add the `no-highlight` class. If the content is not code (e.g. ASCII art), omit the inner `<code>` tag instead.
 
 ### Figures and illustrations
 
