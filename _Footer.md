@@ -1,0 +1,1 @@
+[HTML Diff service](https://services.w3.org/htmldiff) | [AGWG upcoming agendas](https://www.w3.org/WAI/GL/wiki/Upcoming_agendas)
