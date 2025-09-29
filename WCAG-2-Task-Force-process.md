@@ -88,7 +88,7 @@ The Project board (board) uses the following columns for managing the status of 
 - **Fully reviewed:**  Items ready to be merged (or, the in case of _Response Only_, to be modified to “Official Working Groups Response”).  These items will be listed in bi-weekly mail out, and then moved to Done.  This includes:
    * Issues/PRs reviewed by the AG.
    * Bug fixes agreed on by the TF.
-- **Errata for annual refresh:** Class 1 and 2 w3c changes, or class 3 changes which the WG supports for corrections (typically published on an annual basis).
+- **Errata for quarterly refresh:** Class 1 and 2 w3c changes, or class 3 changes which the WG supports for corrections (typically published on a semi-annual basis).
 - **Future version updates:** Substantive normative errata that will accumulate until the the WG releases a new WCAG 2 version
 - **Done:**  Everything merged or completed.
 
@@ -150,7 +150,7 @@ Taking these two concepts together helps understand which changes are listed on 
 
 All perceivable changes to the [TR specification](https://www.w3.org/TR/WCAG22) will be added to the [Errata](https://www.w3.org/WAI/WCAG22/errata/) document. Changes to informative documents, such as [Understanding](https://www.w3.org/WAI/WCAG22/Understanding/) and [Techniques](https://www.w3.org/WAI/WCAG22/Techniques/) are not listed in the Errata document.
 
-Items in the 'Errata for refresh' project column will be incorporated into the editor's draft quarterly, after a CFC. Small editorial changes to informative parts of normative documents do not actually need to be included in the CFC process, but generally we do out of an abundance of caution. Any kind of change to the TR except clear technical gaffs (broken links, broken CSS, broken code) can only be published as part of a date-stamped re-publish. This includes non-normative changes to the TR document. Going forward, the intention is to do an annual republish of the document.  Where substantive corrections exist, they are held in the Future version updates column.
+Items in the 'Errata for refresh' project column will be incorporated into the editor's draft quarterly, after a CFC. Small editorial changes to informative parts of normative documents do not actually need to be included in the CFC process, but generally we do out of an abundance of caution. Any kind of change to the TR except clear technical gaffs (broken links, broken CSS, broken code) can only be published as part of a date-stamped re-publish. This includes non-normative changes to the TR document. Going forward, the intention is to do a semi-annual republish of the document.  Where substantive corrections exist, they are held in the Future version updates column.
 > Substantive corrections are ... not to be considered normative until a new Recommendation is published following the [process to revise a Recommendation](https://www.w3.org/policies/process/#revising-rec).
 
 Any form of correction for the normative document will be listed in its appropriate category on the errata page as soon as it is approved by the working group (through a CFC for most of these changes).  It has not been clarified whether these appear in the editor’s draft.
