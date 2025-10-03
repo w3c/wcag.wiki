@@ -12,7 +12,8 @@ The meetings are in the [https://www.w3.org/events/meetings/12f8250b-23af-4dc1-b
 
 == Changing WCAG documents with GitHub ==
 
-Pull requests (PRs) should be made against the [https://github.com/w3c/wcag main branch]. See the [https://github.com/w3c/wcag/wiki/WCAG-2-Task-Force-process process for the task force] for how changes are approved. Pull requests and issues that are accepted by the working group will be merged into the source documents and the commenter will receive a notification from GitHub that the pull request was accepted. 
+Pull requests (PRs) should be made against the [https://github.com/w3c/wcag main branch]. See the [https://github.com/w3c/wcag/wiki/WCAG-2-Task-Force-process process for the task force] for how changes are approved. Complementary information is also located in the readme at https://github.com/w3c/wcag?tab=readme-ov-file#wcag-web-content-accessibility-guidelines-2 . Pull requests and issues that are accepted by the working group will be merged into the source documents and the commenter will receive a notification from GitHub that the pull request was accepted. 
+
 
 === Suggestions for changes submitted via GitHub pull requests ===
 
