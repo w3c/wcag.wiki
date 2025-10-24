@@ -54,16 +54,20 @@ As a very brief overview:
 
 ## Meetings
 
-1. Appoint a scribe (often Co-facilitator for now).
-2. The facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
+1. Appoint a scribe (typically a TF facilitator or staff).
+1. TF facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
 
 ### Standing Agenda
 
+1. Announcements
+   1. Poll TF members if need to reserve time on call (for items not in ‘For Discussion‘ or at top of ‘Drafted’) 
 1. Review ‘For discussion’ items.
+   1. Generally, top to bottom
 1. Review ‘Drafted’ items (30 min), either:
    1. Move back to **In progress**, with more work to do; or
    1. Move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved; or
    1. Leave in **Drafted**, if discussion was not concluded satisfactorily.
+1. ‘In progress’ items flagged at top of call.
 1. Review [issues closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+no%3Aproject) and [project items closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+project%3Aw3c%2F56+).
 1. Review ‘To do’.
 1. Time permitting, items of interest to participants, including open discussions.
