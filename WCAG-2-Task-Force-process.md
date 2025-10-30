@@ -10,6 +10,7 @@ Contents:
   * [Email template](#Email-template)
 - [GitHub issue triage](#GitHub-issue-triage)
 - [Post-WG review](#Post-WG-review-actions)
+  * [Quarterly errata update actions](#Quarterly-errata-update-actions)
 
 # Overview
 
@@ -309,4 +310,8 @@ Once the review period for the WG has elapsed, the following occurs:
 1. For any new techniques, confirm the appropriate number and adjust both the technique name and the pointer from Understanding documents.
 1. Merge each supported PR and delete the branch.
 1. Edit any Reponse Only issues to make them "Official" instead of "Draft", and close issue, where appropriate.
-1. 
+
+## Quarterly errata update actions
+1. Create a new PR to update the 2.2 and (where applicable) 2.1 errata documents with each of the items in the quarterly errata column (and re-assess the categorization of each item visa vis the w3c change levels).
+1. Prompt Alastair to issue a CFC covering the items in the column
+1. Once the CFC has passed, double check with Ken before beginning the process of merging each of the items (he may request a delay on the errata document update itself)
