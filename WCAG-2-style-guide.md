@@ -26,6 +26,9 @@ In figure captions and references, spell out the word _figure_, numbering illust
 
 Figure 4 A customized checkbox with light grey check (#E5E5E5), which has a contrast ratio of 5.6:1 with the purple box (#6221EA)
 
+### Lists
+
+List terminal punctuation and the preamble preceding lists is markedly varied through WCAG normative and non-normative language. The EO style on lists is to bias to no terminal punctuation on list items that are text fragments, unless one or more of the list items is a sentence. See https://www.w3.org/wiki/WAI_Style_Guide#Lists
 
 ### References
 #### Links to definitions
