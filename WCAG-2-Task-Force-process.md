@@ -67,11 +67,10 @@ As a very brief overview:
 1. Review ‘Drafted’ items (30 min), either:
    1. Move back to **In progress**, with more work to do; or
    1. Move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved; or
-   1. Leave in **Drafted**, if discussion was not concluded satisfactorily.
+   1. Leave in **Drafted**, if only minor tweaks exist and are being undertaken, or discussion was not concluded satisfactorily.
 1. ‘In progress’ items flagged at top of call.
 1. Review [issues closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+no%3Aproject) and [project items closed](https://github.com/w3c/wcag/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+project%3Aw3c%2F56+).
-1. Review ‘To do’.
-1. Time permitting, items of interest to participants, including open discussions.
+1. Time permitting, review ‘To do’, and other items of interest to participants, including open discussions.
 
 [Meeting information](https://www.w3.org/groups/tf/wcag2x-backlog/calendar/)
 
