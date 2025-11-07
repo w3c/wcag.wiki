@@ -113,7 +113,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 - Anything which cannot be resolved (get consensus) in the GitHub thread will be placed on the **For discussion** column and addressed in a TF meeting.
 - Any proposed changes to the specification will be tagged as ErratumRaised.
 
-## Levels issues; Labels of change
+## Levels/labels of issue/change
 The Task Force conceives of changes at various levels, and use a number of labels in github to categorize proposed changes.
 
 - **Normative invisible bug fix:** Any proposed change to the TR space that does NOT cause any visible change to the wording or presentation of the specification itself is tagged as both "Bug Fixes" and "Normative". However, it is not tagged with "ErratumRaised", because the change is not presented to users. As such it does not need to be included in the errata list for WCAG, and these changes can be incorporated without delay. These are fairly rare, and almost exclusively motivated by resolving technical debt.
