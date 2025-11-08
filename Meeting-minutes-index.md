@@ -7,7 +7,10 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### November
 
-- [[2025–11–07]] DRAFT
+- 2025–11–28 — no call due to U.S. holiday
+- [[2025–11–21]] DRAFT
+- 2025–11–14 — no call due to TPAC 2025
+- [[2025–11–07]]
 
 ### October
 
@@ -87,7 +90,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### December
 
-- 2024-12-20, 2024-12-27 -- no call
+- 2024-12-20, 2024-12-27 — no call
 - [2024-12-13](./2024%E2%80%9012%E2%80%9013)
 - [2024-12-06](./2024%E2%80%9012%E2%80%9006)
 
