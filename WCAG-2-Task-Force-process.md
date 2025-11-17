@@ -105,11 +105,11 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
   * Any follow-up discussion should be on the TF list only.
   * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
 - Each change is categorized into one of the five “Levels of issue/change” below.
-- The non-normative ‘bug fixes’ category will be merged already, but (for transparency) the email would list the PRs of these.
-- AG has two weeks to comment on the PR or issue.
+- The non-normative ‘bug fixes’ category and the TF Response-only issues are listed under 'Resolved'. Such bug fix PRs and TF responses can be closed as each is added to the email.
+- AG has two weeks to comment on the other PRs and issues.
 - We will aim to deal with as much as possible asynchronously.
 - The Friday meeting may be time-boxed to discuss initial feedback.  The TF may make updates to improve the chance of approval.
-- Issues/PRs which have had at least four people give a thumbs-up or review (either through the GitHub assign/review process or discussed on a Task Force call), and for which no concrete objections remain, will be considered to have consensus.
+- Issues/PRs which have had at least three people give a thumbs-up or review (either through the GitHub assign/review process or discussed on a Task Force call), and for which no concrete objections remain, will be considered to have consensus.
 - Anything which cannot be resolved (get consensus) in the GitHub thread will be placed on the **For discussion** column and addressed in a TF meeting.
 - Any proposed changes to the specification will be tagged as ErratumRaised.
 
