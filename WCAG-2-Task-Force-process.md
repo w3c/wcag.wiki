@@ -130,7 +130,9 @@ The Task Force conceives of changes at various levels, and use a number of label
 
 - **Bug fix:**  For informative documents, trivial editorial corrections (e.g., typos, spelling, subject-verb agreement, punctuation), style consistency, code syntax corrections, broken links, technical debt changes (changes made to reduce maintenance overhead), etc., will be labelled as "Bug fixes" and reported in the review period, but the work will be done as the fixes are okayed by the task force.
 
-- **Response-Only:**  Draft comment on an issue that does not result in a change to non-normative content or interpretation.  The established process for this is that the words **Draft Working Group Response** appear in bold at the top of the comment that contains the proposed response.  Typically the response is not in the first person, but is written as if coming from the working group.  The item is given a label of "Response-Only".
+- **Response-Only:**  Draft comment on an issue that does not result in a change to non-normative content or interpretation. The item is given a label of "Response-Only". We now have two tiers of response-only actions:
+  - **Draft Working Group Response** for items more likely to need WG response. The established process for this is that the words "Draft Working Group Response" appear in bold at the top of the comment that contains the proposed response.  Typically the response is not in the first person, but is written as if coming from the working group. We are now providing a single-line conclusion, plus a Rationale section.
+  - **TF Response** for items that should be reviewed by the task force. These are kept brief, and are labelled in "Proposed TF response". Once the TF agrees, it is changed to "TF response", and the larger working group is only be notified of the closed issue, in the same way as resolved bug fixes.
 
 ## Errata changes
 
