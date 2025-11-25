@@ -87,6 +87,10 @@ Similar to ambiguous quality requirement for alterative to time-based media, the
 
 This relates to sub-optimal definition for web page and that alternative terms (e.g., view) remain problematic.
 
+# Additional seizures and physical reaction triggers
+
+There is the potential for more vestibular disorder triggers beyond those (vaguely) defined in WCAG 2. One such trigger is discussed in https://github.com/w3c/wcag/issues/4736.
+
 # Other ideas
 
 ## Image formats
