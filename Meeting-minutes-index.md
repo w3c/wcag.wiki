@@ -4,11 +4,14 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2025
 
+### December
+
+- [[2025–12–05]] DRAFT
 
 ### November
 
 - 2025–11–28 — no call due to U.S. holiday
-- [[2025–11–21]] DRAFT
+- [[2025–11–21]]
 - 2025–11–14 — no call due to TPAC 2025
   - See [minutes from the TPAC time slot](https://www.w3.org/2025/11/13-wcag2-backlog-minutes.html)
 - [[2025–11–07]]
