@@ -6,7 +6,10 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### December
 
-- [[2025–12–05]] DRAFT
+- 2025–12–26 — no call this week or next
+- [[2025–12–19]] DRAFT
+- [[2025–12–12]] DRAFT
+- [[2025–12–05]]
 
 ### November
 
