@@ -4,7 +4,7 @@ Attendance (#):
 
 Regrets: 
 
-[Usual attendees:] Bruce Bailey, Dan Bjorge, Alastair Campbell, Steve Faulkner, Ken Franqueiro, Mike Gower, Patrick Lauke, Gundula Niemann, Scott O'Hara, Lori Oakley, Adam Page, Giacomo Petri, Francis Storr, Filippo Zorzi
+[Usual attendees:] Bruce Bailey, Dan Bjorge, Alastair Campbell, Steve Faulkner, Ken Franqueiro, Mike Gower, Duff Johnson, Baldino Morelli, Patrick Lauke, Gundula Niemann, Scott O'Hara, Lori Oakley, Adam Page, Giacomo Petri, Francis Storr, Filippo Zorzi
 
 ## Agenda and Announcements
 
