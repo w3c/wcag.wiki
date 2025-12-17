@@ -1,6 +1,8 @@
 Contents:
 - [Overview](#Overview)
 - [Weekly tasks](#Weekly-tasks)
+  * [Facilitators](#Facilitators-manage-incoming-issues-and-the-board)
+  * [Participants](#Participants-review-the-board)
   * [Meetings](#Meetings)
     - [Standing Agenda](#Standing-Agenda)
 - [Project board](#Project-board)
