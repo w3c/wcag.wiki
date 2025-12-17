@@ -14,7 +14,7 @@ Contents:
 
 # Overview
 
-Predominantly informative WCAG 2.x content is worked on by The WCAG 2.x Backlog Task Force (TF) within the Accessibility Guidelines (AG) Working Group (WG).
+the WCAG 2 Task Force (TF) works on predominantly informative content in the Web Content Accessibilty Guidelines 2.0 through 2.2. It is a task force within the Accessibility Guidelines (AG) Working Group (WG).
 
 Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimize the process for efficient and transparent working. 
 
@@ -24,32 +24,34 @@ Most of the work gets done on GitHub; if there is an impasse, or decisions neede
 
 As a very brief overview:
 - Issues or Pull Requests (PRs) are raised.
+- Members may personally comment on issues.
 - Someone takes on issue/PR as an assignment.
-- When drafted, the Task Force reviews it.
-- When agreed by TF, the AG review it.
-- If either stage is not approved, it goes back to drafting.
-- If approved by both, it is merged or closed.
+- When drafted, the Task Force reviews it and typically makes suggestions that are reviewed asynchronously and at TF meetings.
+- If  there is not general support, it goes back to Draft (and where there is no clear direction, may go back to In progress.
+- When agreed by TF, it goes into a queue for the WG to review it.
+- The TF attempts to address feedback, while resisting scope creep; new issues may be raised in response.
+- If approved by the WG, it is merged or closed; if there is not sufficient support, it may be revised by the TF and put through another review period.
 
 # Weekly tasks
 
 ## Facilitators manage incoming issues and the board
 
-1. Review the new issues (both), PRs (Mike), and discussions (Bruce) opened during the week, perform a light triage, add labels or comments as appropriate. See [Issue triage](#github-issue-triage) for a breakdown.
-1. Monitor stale items on the board and encourage the progression of issues.
+1. Review the new issues (both), PRs (Patrick?), and discussions (co-facilitator?) opened during the week, perform a light triage, add labels or comments as appropriate. See [Issue triage](#github-issue-triage) for a breakdown.
+1. Monitor stale items on the board and encourage the progression of issues, both in emails to the group and direct contact with individuals, either in the meeting or asynchronously.
 1. Assess the items in **Draft**. Where a PR is commented as closing an issue (e.g., “Closes #issueNumber”) the PR should be add to the Project, and the Issue should be removed.  If the PR does not close the issue, both the PR and Issue remain on the Project board.
 1. For new techniques, ensure the filenames do not include a suffix and number. For instance, if someone creates aria26.html about using aria to do X, rename it to something like using-aria-to-do-X.html.
-1. Prepare agenda for Friday call, where it deviates from the standing agenda outlined in a section below.
-1. Handle the merging of WG-approved PRs, and the recording of errata (see Post WG-review actions).
-1. Periodically review GitHub Issues labelled with certain criteria (e.g., “Inactive, close soon”).  Issues that do have not been replied in over a year may be closed _without_ adding labels.
-1. Check that issues closed on the repo are properly captured in the project, where effort of TF members was involved (e.g., search for “is:issue is:closed no:project”, and where no PR is in milestone column).
+1. Prepare and distribute agenda for Friday call, which typically does not deviate from the [Standing agenda](#standing-agenda) outlined below.
+1. Handle the merging of WG-approved PRs, and the recording of errata (see [Post WG-review actions](#post-wg-review-actions)).
+1. Periodically review GitHub Issues, typically outside the Project, labelled with certain criteria (e.g., “Inactive, close soon”).  Issues that do have not been replied in over a year may be closed _without_ adding labels.
+1. Check that issues closed on the repo are properly captured in the project (i.e., Add the project), where effort of TF members was involved (e.g., search for “is:issue is:closed no:project”, and where no PR is in milestone column).
 
 ## Participants review the board:
 
 1. Examine the **To Do** issues on the project board.
    1. If they see one they are interested in, self-assign it.
    1. When they begin working on it, change its status to **In Progress**.
-1. Curate PRs they created to completion, including incorporating feedback from WG review.
-   1. When ready to be reviewed by the group, change status changed to **Drafted**
+1. Shepherd PRs they created to completion, including incorporating feedback from WG review.
+   1. When ready to be reviewed by the group, change status to **Drafted**
    1. Label them as _Bug Fix_, _Editorial_, or _Substantive_.
 1. Review and comment on other’s items with a **Drafted** status, including self-assigning as a Reviewer.
 
@@ -57,6 +59,7 @@ As a very brief overview:
 
 1. Appoint a scribe (typically a TF facilitator or staff).
 1. TF facilitators will follow a prepared agenda, or where there is not one prepared, use the following standing agenda.
+1. Consider time-boxing each issue, with an objective to arrive at an action (e.g., incorporate minor changes and move to **Ready for approval**, incorporate feedback and revisit next week, outline plan, etc)
 
 ### Standing Agenda
 
@@ -64,7 +67,7 @@ As a very brief overview:
    1. Poll TF members if need to reserve time on call (for items not in ‘For Discussion‘ or at top of ‘Drafted’) 
 1. Review ‘For discussion’ items.
    1. Generally, top to bottom
-1. Review ‘Drafted’ items (30 min), either:
+1. Review ‘Drafted’ items (45 min), either:
    1. Move back to **In progress**, with more work to do; or
    1. Move to **Ready for approval**, if there is general agreement the issue is sufficiently resolved; or
    1. Leave in **Drafted**, if only minor tweaks exist and are being undertaken, or discussion was not concluded satisfactorily.
@@ -88,10 +91,11 @@ The Project board (board) uses the following columns for managing the status of 
 - **Ready for approval:**  Items queued for AG approval.
 - **Sent for WG approval:**  Items added to the email to the working group for approval.
    * Items stay in this column for two weeks, and are moved during the two week window or when finished.
-- **For discussion:**  TF reviewed items that did not reach consensus (and therefore were not merged), to be discussed at a synchronous meeting.
+- **For discussion:**  Critical WG member feedback, to be discussed at a synchronous meeting.
 - **Fully reviewed:**  Items ready to be merged (or, the in case of _Response Only_, to be modified to “Official Working Groups Response”).  These items will be listed in bi-weekly mail out, and then moved to Done.  This includes:
    * Issues/PRs reviewed by the AG.
    * Bug fixes agreed on by the TF.
+   * Response-only items that are considered non-controversial
 - **Errata for quarterly refresh:** Class 1 and 2 w3c changes, or class 3 changes which the WG supports for corrections (typically published on a semi-annual basis).
 - **Future version updates:** Substantive normative errata that will accumulate until the the WG releases a new WCAG 2 version
 - **Done:**  Everything merged or completed.
@@ -101,7 +105,7 @@ Generally issues/PRs go from left to right, but may go back one or more steps if
 # Approval process for changes
 
 - Send a summary email every two weeks (generally on a Monday).  See [Email template](#email-template).
-  * Email the [TF list](mailto:public-wcag2-issues@w3.org), CCing the AG list.
+  * Email the [AG list](mailto: w3c-wai-gl@w3.org).
   * Any follow-up discussion should be on the TF list only.
   * Each email contains all the items up for approval, and all the items merged since the last email (both Bug Fixes and approved Editorial and Substantive changes).
 - Each change is categorized into one of the five “Levels of issue/change” below.
