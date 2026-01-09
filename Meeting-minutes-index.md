@@ -2,6 +2,12 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 - [Template for minutes](Template)
 
+## 2026
+
+### January
+
+- [[2026–01–09]]
+
 ## 2025
 
 ### December
