@@ -6,6 +6,7 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ### January
 
+- [[2026–01–23]]
 - [[2026–01–16]]
 - [[2026–01–09]]
 
