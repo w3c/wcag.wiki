@@ -94,7 +94,7 @@ The Project board (board) uses the following columns for managing the status of 
 - **Sent for WG approval:**  Items added to the email to the working group for approval.
    * Items stay in this column for two weeks, and are moved during the two week window or when finished.
 - **For discussion:**  Critical WG member feedback, to be discussed at a synchronous meeting.
-- **Fully reviewed:**  Items ready to be merged (or, the in case of _Response Only_, to be modified to “Official Working Groups Response”).  These items will be listed in bi-weekly mail out, and then moved to Done.  This includes:
+- **Fully reviewed:**  Items ready to be merged (or, the in case of _Response Only_, to be modified to “Official Working Group Response”).  These items will be listed in bi-weekly mail out, and then moved to Done.  This includes:
    * Issues/PRs reviewed by the AG.
    * Bug fixes agreed on by the TF.
    * Response-only items that are considered non-controversial
