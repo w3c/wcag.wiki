@@ -53,9 +53,9 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
 <dt>success criterion, success criteria</dt>
 <dd>
   <ul>
-    <li>Both the singular and plural terms should *only* be capitalized when accompanied by the number(s) and name(s) of one or more success criteria, which frequently occurs as part of a link name (e.g., "Refer to Success Criterion 2.2.1 Timing Adjustable").</li>
+    <li>Both the singular and plural terms should <em>only</em> be capitalized when accompanied by the number(s) and name(s) of one or more success criteria, which frequently occurs as part of a link name (e.g., "Refer to Success Criterion 2.2.1 Timing Adjustable").</li>
     <li>When the term stands alone (without number/name), use lowercase (e.g., "This success criterion is...").</li>
-    <li>When an SC number and name are referenced, there should **not** be a colon in between.</li>
+    <li>When an SC number and name are referenced, there should <strong>not</strong> be a colon in between.</li>
   </ul>
 </dd>
 <dt>web</dt>
