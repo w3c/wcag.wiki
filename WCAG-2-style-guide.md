@@ -59,6 +59,6 @@ Since the [terms](https://www.w3.org/Guide/manual-of-style/#Terms) section of th
   </ul>
 </dd>
 <dt>web</dt>
-<dd>lowercase when used by itself, including as an adjective (such as "web accessibility", "web page", "web application") and a noun ("making the web accessible"). See </dd>
-<dd>website, but web page</dd>
+  <dd>lowercase when used by itself, including as an adjective (such as "web accessibility", "web page", "web application") and a noun ("making the web accessible").</dd>
+  <dd>website is one word; web page is two words</dd>
 </dl>
