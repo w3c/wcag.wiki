@@ -171,14 +171,12 @@ Any form of correction for the normative document will be listed in its appropri
 
 ## Email template
 
-Subject:  `WCAG 2 proposed changes (review by [DATE])`
+Subject: `WCAG 2 proposed changes (review by [DATE])`
 
 ```
-The following email outlines the updates proposed and implemented by the WCAG 2 Task Force.  It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
+This email outlines the updates proposed and implemented by the WCAG 2 Task Force. It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
 
 # How to provide feedback on the following changes
-
-For proposed non-normative changes:
 
 1. Give a thumbs up on the Pull Request description to agree. We are looking for at least four +1 votes (activating the 👍 emoji) for substantive or errata changes.
 
@@ -189,42 +187,56 @@ For proposed non-normative changes:
 * If you spot a problem with an implemented bug fix, open a new issue.
 
 
-# Proposed substantive changes (changes that meaningfully add or alter existing non-normative 
+
+## Proposed normative changes
+
+The Task Force has identified the following normative changes (including both substantive and editorial changes).
+
+These are listed here to initiate a normative review process. They will be added to an upcoming call, and if the attending working group members are in general agreement, they will go through a formal Call for Consensus (CFC) process.
+
+* [Issue name] #1234 [Link to issue in github]
+
+[OR: None this cycle]
+
+
+
+
+## Proposed substantive non-normative changes (changes that meaningfully add or alter existing non-normative 
 guidance)
 
-None this cycle.
+* [Issue name] #1234 [Link to issue in github]
+
+[OR: None this cycle]
 
 
 
-# Proposed editorial changes (small improvements to language intended to clarify existing guidance)
 
-None this cycle.
+## Proposed editorial non-normative changes (small improvements to language intended to clarify existing guidance)
 
+* [Issue name] #1234 [Link to issue in github]
 
-
-# Proposed responses to issues (for which we are not going to create a PR)
-
-None this cycle.
+[OR: None this cycle]
 
 
----
+
+
+## Proposed responses to issues (for which we are not going to create a PR)
+
+* [Issue name] #1234 [Link to issue in github]
+
+[OR: None this cycle]
+
+
 
 # Implemented bug fixes
 
 The following fixes - including trivial editorial and technical corrections such as typos and broken links - have been incorporated since the last email to the group.
 
-None this cycle.
+* [Issue name] #1234 [Link to issue in github]
+
+[OR: None this cycle]
 
 
----
-
-# Proposed normative change
-
-In addition to the non-normative changes in the sections below, the Task Force has identified the following normative changes (including both substantive and editorial changes).
-
-These are listed here to initiate a normative review process. They will be added to an upcoming call, and if the attending working group members are in general agreement, they will go through a formal Call for Consensus (CFC) process.
-
----
 
 # How to participate in future task force work
 
