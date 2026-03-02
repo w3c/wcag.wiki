@@ -174,25 +174,34 @@ Any form of correction for the normative document will be listed in its appropri
 Subject: `WCAG 2 proposed changes (review by [DATE])`
 
 ```
-This email outlines the updates proposed and implemented by the WCAG 2 Task Force. It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
+This email outlines the updates proposed and implemented by the
+WCAG 2 Task Force. It provides a two-week window for Working Group
+members to review non-normative WCAG 2 updates, and consists of
+changes in several categories.
 
 # How to provide feedback on the following changes
 
-1. Give a thumbs up on the Pull Request description to agree. We are looking for at least four +1 votes (activating the 👍 emoji) for substantive or errata changes.
+1. Give a thumbs up on the Pull Request description to agree.
+   We are looking for at least four +1 votes (activating the 👍 emoji)
+   for substantive or errata changes.
 
 2. Or provide feedback in the conversation thread to request changes.
 
-* Based on feedback, those changes will be merged or brought back for another review.
-* For proposed draft responses to issues, give a thumbs up or comment.
-* If you spot a problem with an implemented bug fix, open a new issue.
+* Based on feedback, changes will be merged or brought back for another review
+* For proposed draft responses to issues, give a thumbs up or comment
+* If you spot a problem with an implemented bug fix, open a new issue
 
 
 
 ## Proposed normative changes
 
-The Task Force has identified the following normative changes (including both substantive and editorial changes).
+The Task Force has identified the following normative changes
+(including both substantive and editorial changes).
 
-These are listed here to initiate a normative review process. They will be added to an upcoming call, and if the attending working group members are in general agreement, they will go through a formal Call for Consensus (CFC) process.
+These are listed here to initiate a normative review process.
+They will be added to an upcoming call, and if the attending working group
+members are in general agreement, they will go through a formal
+Call for Consensus (CFC) process.
 
 * [Issue name] #1234 [Link to issue in github]
 
@@ -201,7 +210,8 @@ These are listed here to initiate a normative review process. They will be added
 
 
 
-## Proposed substantive non-normative changes (changes that meaningfully add or alter existing non-normative 
+## Proposed substantive non-normative changes
+(changes that meaningfully add or alter existing non-normative 
 guidance)
 
 * [Issue name] #1234 [Link to issue in github]
@@ -211,7 +221,8 @@ guidance)
 
 
 
-## Proposed editorial non-normative changes (small improvements to language intended to clarify existing guidance)
+## Proposed editorial non-normative changes
+(small improvements to language intended to clarify existing guidance)
 
 * [Issue name] #1234 [Link to issue in github]
 
@@ -230,7 +241,9 @@ guidance)
 
 # Implemented bug fixes
 
-The following fixes - including trivial editorial and technical corrections such as typos and broken links - have been incorporated since the last email to the group.
+The following fixes - including trivial editorial and technical corrections
+such as typos and broken links - have been incorporated since the last
+email to the group.
 
 * [Issue name] #1234 [Link to issue in github]
 
