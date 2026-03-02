@@ -171,56 +171,73 @@ Any form of correction for the normative document will be listed in its appropri
 
 ## Email template
 
-Subject:  WCAG 2 proposed changes (review by [DATE])
+Subject:  `WCAG 2 proposed changes (review by [DATE])`
 
+```
 The following email outlines the updates proposed and implemented by the WCAG 2 Task Force.  It provides a two-week window for Working Group members to review non-normative WCAG 2 updates, and consists of changes in several categories.
 
-**Proposed normative change**
+# How to provide feedback on the following changes
 
-In addition to the non-normative changes in the sections below, the Task Force has identified a normative change for the Working Group.  This is listed here to initiate a normative review process.  It will be added to an upcoming call, and if the attending working group members are in general agreement, it will go through a CFC process.
+For proposed non-normative changes:
 
-**How to provide feedback on the following changes**
+1. Give a thumbs up on the Pull Request description to agree. We are looking for at least four +1 votes (activating the 👍 emoji) for substantive or errata changes.
 
-For proposed substantive or editorial changes:
+2. Or provide feedback in the conversation thread to request changes.
 
-1. Give a thumbs up on the Pull Request description to agree.  We are looking for at least four +1 votes (activating the 👍 emoji) for substantive or errata changes.
+* Based on feedback, those changes will be merged or brought back for another review.
+* For proposed draft responses to issues, give a thumbs up or comment.
+* If you spot a problem with an implemented bug fix, open a new issue.
 
-1. Or provide feedback in the conversation thread to request changes.
-  - Based on feedback, those changes will be merged or brought back for another review.
-  - For proposed draft responses to issues, give a thumbs up or comment.
-  - If you spot a problem with an implemented bug fix, open a new issue.
 
-**Proposed editorial errata changes** (changes that do not meaningfully alter informative language in a normative document)
-
-None this cycle.
-
-**Proposed substantive changes** (changes that meaningfully add or alter existing non-normative 
+# Proposed substantive changes (changes that meaningfully add or alter existing non-normative 
 guidance)
 
 None this cycle.
 
-**Proposed editorial changes** (small improvements to language intended to clarify existing guidance)
+
+
+# Proposed editorial changes (small improvements to language intended to clarify existing guidance)
 
 None this cycle.
 
-**Proposed responses to issues** (for which we are not going to create a PR)
+
+
+# Proposed responses to issues (for which we are not going to create a PR)
 
 None this cycle.
 
-**Implemented bug fixes** (already incorporated trivial editorial and technical corrections such as typos and broken links)
+
+---
+
+# Implemented bug fixes
+
+The following fixes - including trivial editorial and technical corrections such as typos and broken links - have been incorporated since the last email to the group.
 
 None this cycle.
 
-**How to participate in future task force work**
 
-- Attend [Friday call](https://www.w3.org/groups/tf/wcag2x-backlog/calendar/).
-- Participate asynchronously in [GitHub discussions](https://github.com/w3c/wcag/discussions).
-- Self-assign issues on the [project board](https://github.com/orgs/w3c/projects/56/views/1).
-- Subscribe to Listserv:  [public-wcag2-issues@w3.org](mailto:public-wcag2-issues@w3.org).
+---
 
-**Completed changes**
+# Proposed normative change
 
-A table showing [all merged changes by date](https://github.com/orgs/w3c/projects/56/views/7) is available.
+In addition to the non-normative changes in the sections below, the Task Force has identified the following normative changes (including both substantive and editorial changes).
+
+These are listed here to initiate a normative review process. They will be added to an upcoming call, and if the attending working group members are in general agreement, they will go through a formal Call for Consensus (CFC) process.
+
+---
+
+# How to participate in future task force work
+
+- Attend the Friday call https://www.w3.org/groups/tf/wcag2x-backlog/calendar/
+- Participate asynchronously in GitHub discussions https://github.com/w3c/wcag/discussions
+- Self-assign issues on the project board https://github.com/orgs/w3c/projects/56/views/1
+- Subscribe to Listserv:  public-wcag2-issues@w3.org
+
+# Completed changes
+
+A table showing all merged changes by date: https://github.com/orgs/w3c/projects/56/views/7
+```
+
 
 # GitHub Issue triage
 
