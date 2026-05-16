@@ -16,7 +16,7 @@ Contents:
 
 # Overview
 
-the WCAG 2 Task Force (TF) works on predominantly informative content in the Web Content Accessibilty Guidelines 2.0 through 2.2. It is a task force within the Accessibility Guidelines (AG) Working Group (WG).
+The **WCAG 2.x Backlog Task Force** (TF) works on predominantly informative content in the Web Content Accessibility Guidelines 2.0 through 2.2. It is a task force within the Accessibility Guidelines Working Group (AGWG).
 
 Compared to other task forces, substantially more issues exist, and a greater number of new issues are created, so we have tried to optimize the process for efficient and transparent working. 
 
