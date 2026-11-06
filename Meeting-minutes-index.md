@@ -4,10 +4,13 @@ Meeting minutes are linked from here.  Although everything is in [GitHub](../iss
 
 ## 2026
 
+### November
+
+- [[2026–11–06]]
+
 ### October
 
-- 2026–10–30 - no meeting
-- 2026–10–29 - during TPAC
+- 2026–10–30 - no meeting (TPAC week)
 - [[2026–10–23]]
 - [[2026–10–16]]
 - [[2026–10–09]]
